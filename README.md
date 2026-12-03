@@ -6,6 +6,60 @@ The application copies a configured table from PostgreSQL 17 and writes it to ei
 
 To reproduce Fig. 9b, follow [Reproduce Fig. 9b](#reproduce-fig-9b).
 
+## Original Codebases
+**XDBC Server**: https://github.com/polydbms/xdbc-server
+
+**XDBC Client**: https://github.com/polydbms/xdbc-client
+
+**XDBC Postgres FDW**: https://github.com/polydbms/pg_xdbc_fdw
+
+**XDBC Sigmod Availability and Reproducbility Initiaitive Artifact**: https://github.com/polydbms/xdbc-sigmod-ari/
+
+## Report-to-Code Index
+*NOTE: Given that our implementation is in Golang, whereas the original was done with C and C++, all of the files listed below are considered "new" files rather than modified*
+
+### Section 2.2: Our Implementation
+#### (De-)Compression
+- **internal/compression/compression.go**: Implements the key (de-)compression mechanisms, primarily with the assistance of Snappy library calls. Also maps compression IDs to actual compression codecs.
+
+- **internal/compression/stage.go**: Assigns available threads to (de-)compression work, and those worker threads standby for inputs in a queue to perform related actions upon the contents of the provided buffers.
+
+#### Network
+- **internal/network/transport.go**: The "core" of our networking code. Provides means to initiate network handshakes and to allow clients/servers to send/receive over the network.
+
+- **internal/network/header.go**: Defines the schema/format of an application-level header as part of our networking protocol, containing information about the payload and the message type.
+
+#### Shared Memory Pools and Buffer Management
+- **internal/pool/header.go**: Defines the schema/format of a logical buffer's header, which sits inside a shared memory pool and contains information about the payload and sequencing.
+
+- **internal/pool/pool.go**: Provides a means to initialize a shared memory pool for a server/client, acquire and release buffers from/to the pool, and extract a logical buffer's contents from the shared memory pool (see report's "Buffer Management").
+
+#### Inter-Stage Queues
+- **internal/queue/queue.go**: Provides a means to initialize a queue for communications between two stages within a server/client, as well as a means to push/pop shared pool buffer IDs to/from the queue.
+
+#### Data Source Readers
+- **internal/source/reader.go**: The "core" of the Read stage, reading the actual Postgres table column values and writing those contents to buffers within the shared memory pool for future stages to process.
+
+- **internal/source/columns.go**: Provides a translation from SQL column types to equivalent Golang representations.
+
+#### Writers / Targets
+- **internal/target/csv.go**: Implements the core CSV-specific writer mechanisms and its initialization method, taking intermediate contents from the buffers provided to it and writing them to a CSV file. Additional helper functions aim to ensure correct formatting in the produced file and to consume the pool's buffers provided via a queue.
+
+- **internal/target/target.go**: Implements the core Postgres-specific writer mechanisms and its initialization method, taking intermediate contents from the buffers provided to it and writing them to a Postgres table. Additional helper functions are used to consume the pool's buffers provided via a queue.
+
+#### Coordinator / Pipeline
+- **internal/transfer/pipeline.go**: The "core" pipeline coordinator. Provides a means to initialize a new pipeline with all of its stages and potentially several workers per stage, while ensuring all network conections perform a handshake and that all workers terminate upon the transfer completing or failing.
+- **internal/transfer/config.go**: Defines a pipeline configuration, including the minimum number of queues to avoid a deadlock (see report's "Deadlock Prevention"),  ensuring a positive number of workers per stage, and partitioning the source table into contiguous ranges (see report's "Parallel execution").
+
+### Section 2.3: Implementation Differences
+- **internal/format/row/scalar.go**: Provides helper functions to decode Postgres-specific type values into types compatible with Golang. Supports the "Data Representation"-related paragraphs.
+
+### Section 4.1: Replication Results
+- **cmd/harness/main.go**: The "core" of the evaluation harness that dispatches the necessary subcommands and handles timeouts to complete requested transfers.
+
+- **cmd/harness/benchall.go**: Responsible for starting the actual transfers across all of the requested datasets, including the necessary XDBC clients/servers and downloading the necessary datasets.
+
+
 ## Try it in 5 minutes
 
 Already have Docker (with Compose v2), Make and Git? Run:
