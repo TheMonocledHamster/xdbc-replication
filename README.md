@@ -18,6 +18,8 @@ To reproduce Fig. 9b, follow [Reproduce Fig. 9b](#reproduce-fig-9b).
 ## Report-to-Code Index
 *NOTE: Given that our implementation is in Golang, whereas the original was done with C and C++, all of the files listed below are considered "new" files rather than modified*
 
+*AI NOTE: Files that are produced with "substantial" AI support are denoted with an (AI) prefix at the start of the file name/path*
+
 ### Section 2.2: Our Implementation
 #### (De-)Compression
 - **internal/compression/compression.go**: Implements the key (de-)compression mechanisms, primarily with the assistance of Snappy library calls. Also maps compression IDs to actual compression codecs.
@@ -48,16 +50,16 @@ To reproduce Fig. 9b, follow [Reproduce Fig. 9b](#reproduce-fig-9b).
 - **internal/target/target.go**: Implements the core Postgres-specific writer mechanisms and its initialization method, taking intermediate contents from the buffers provided to it and writing them to a Postgres table. Additional helper functions are used to consume the pool's buffers provided via a queue.
 
 #### Coordinator / Pipeline
-- **internal/transfer/pipeline.go**: The "core" pipeline coordinator. Provides a means to initialize a new pipeline with all of its stages and potentially several workers per stage, while ensuring all network conections perform a handshake and that all workers terminate upon the transfer completing or failing.
+- **(AI) internal/transfer/pipeline.go**: The "core" pipeline coordinator. Provides a means to initialize a new pipeline with all of its stages and potentially several workers per stage, while ensuring all network conections perform a handshake and that all workers terminate upon the transfer completing or failing.
 - **internal/transfer/config.go**: Defines a pipeline configuration, including the minimum number of queues to avoid a deadlock (see report's "Deadlock Prevention"),  ensuring a positive number of workers per stage, and partitioning the source table into contiguous ranges (see report's "Parallel execution").
 
 ### Section 2.3: Implementation Differences
 - **internal/format/row/scalar.go**: Provides helper functions to decode Postgres-specific type values into types compatible with Golang. Supports the "Data Representation"-related paragraphs.
 
 ### Section 4.1: Replication Results
-- **cmd/harness/main.go**: The "core" of the evaluation harness that dispatches the necessary subcommands and handles timeouts to complete requested transfers.
+- **(AI) cmd/harness/main.go**: The "core" of the evaluation harness that dispatches the necessary subcommands and handles timeouts to complete requested transfers.
 
-- **cmd/harness/benchall.go**: Responsible for starting the actual transfers across all of the requested datasets, including the necessary XDBC clients/servers and downloading the necessary datasets.
+- **(AI) cmd/harness/benchall.go**: Responsible for starting the actual transfers across all of the requested datasets, including the necessary XDBC clients/servers and downloading the necessary datasets.
 
 
 ## Try it in 5 minutes
