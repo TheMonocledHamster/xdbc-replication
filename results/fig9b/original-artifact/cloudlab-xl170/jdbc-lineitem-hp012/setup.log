@@ -1,0 +1,10 @@
+e1134844412b6c1cf62258c498e1b4637a877b7b12b58aa8de2671a86eaf9aae
+ccc3f2831b56ace92f67f6c9e615e5e2102e64ea9722ec9ac7cb34c77a7d4fa7
+6a3430c1887c9cb524254ed5c4bc2a84a77ff3758a8390f51cb07b8b08a6042e
+2afc729178090ca9f92aa1230fbcae2f71375bb3b7d950ff28bd876f67afea17
+COPY 59986052
+ANALYZE
+ALTER SERVER
+{drivername=org.postgresql.Driver,url=jdbc:postgresql://pg1:5432/db1,querytimeout=1200,jarfile=/pg_xdbc_fdw/ressources/driver/postgresql-42.7.4.jar,maxheapsize=40000}
+native lineitem rows|59986052
+SETUP_DONE

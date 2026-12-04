@@ -1,0 +1,1 @@
+{"run_id":"20261120T195248Z","machine":"xdbc-only-acs","cpus":20,"mem_gb":62.7,"dataset":"acs","system":"ours","sink":"csv","round":1,"seconds":10.577,"rows":1476313,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi","time":"2026-11-20T19:53:27Z"}

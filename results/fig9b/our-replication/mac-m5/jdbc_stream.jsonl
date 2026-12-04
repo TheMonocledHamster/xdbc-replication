@@ -1,0 +1,8 @@
+{"dataset":"iot","system":"jdbc-stream","sink":"pg","round":1,"seconds":136.1,"rows":5833099,"ok":true,"battery":"90%; discharging"}
+{"dataset":"acs","system":"jdbc-stream","sink":"pg","round":1,"seconds":71.4,"rows":1476313,"ok":true,"battery":"89%; discharging"}
+{"dataset":"icu","system":"jdbc-stream","sink":"pg","round":1,"seconds":80.7,"rows":8978893,"ok":true,"battery":"89%; discharging"}
+{"dataset":"iot","system":"jdbc-stream","sink":"csv","round":1,"seconds":122.41,"rows":5833099,"ok":true,"battery":"unrecorded"}
+{"dataset":"acs","system":"jdbc-stream","sink":"csv","round":1,"seconds":61.4,"rows":1476313,"ok":true,"battery":"unrecorded"}
+{"dataset":"icu","system":"jdbc-stream","sink":"csv","round":1,"seconds":59.9,"rows":8978893,"ok":true,"battery":"unrecorded"}
+{"dataset":"lineitem","system":"jdbc-stream","sink":"csv","round":1,"seconds":347.5,"rows":59986052,"ok":true,"note":"","battery":"86%; charging"}
+{"dataset":"lineitem","system":"jdbc-stream","sink":"pg","round":1,"seconds":404.3,"rows":59986052,"ok":true,"note":"","battery":"88%; charging"}

@@ -1,0 +1,4 @@
+  round 1  ours   PG -> CSV    11.05 s  1476313 rows  ok
+  round 1  ours   PG -> CSV    29.14 s  5833099 rows  ok
+  round 1  ours   PG -> CSV    19.59 s  8978893 rows  ok
+R8B_DONE

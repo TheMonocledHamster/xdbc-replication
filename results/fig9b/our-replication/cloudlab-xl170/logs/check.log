@@ -1,0 +1,18 @@
+  rounds:   1, sinks: csv
+  ours:     transfer_multi
+bench acs: 1476313 source rows, 1 rounds, systems=ours,native sinks=csv
+  round 1  native PG -> CSV    55.93 s  1476313 rows  ok
+  round 1  ours   PG -> CSV    10.96 s  1476313 rows  ok
+| dataset | Ours PG→CSV | Native PG→CSV |
+|---|---|---|
+| acs | 11.0 | 55.9 |
+  rounds:   1, sinks: csv
+  ours:     transfer_multi
+bench acs: 1476313 source rows, 1 rounds, systems=ours,native,jdbc sinks=csv
+  round 1  native PG -> CSV    55.60 s  1476313 rows  ok
+  round 1  jdbc   PG -> CSV   209.83 s  1476313 rows  ok
+  round 1  ours   PG -> CSV    11.39 s  1476313 rows  ok
+| dataset | Ours PG→CSV | Native PG→CSV | JDBC PG→CSV |
+|---|---|---|---|
+| acs | 11.4 | 55.6 | 209.8 |
+CHECK_DONE

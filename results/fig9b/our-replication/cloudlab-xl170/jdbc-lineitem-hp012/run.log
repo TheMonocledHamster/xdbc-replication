@@ -1,0 +1,1191 @@
+ bench-source Pulling 
+ 40748add9f4f Pulling fs layer 
+ c5d30bae042e Pulling fs layer 
+ 09a41098055b Pulling fs layer 
+ cab0e189e71d Pulling fs layer 
+ 5560a5ec5caf Pulling fs layer 
+ 2149995cda83 Pulling fs layer 
+ 7bc04a78df3b Pulling fs layer 
+ 9c65968cf2ec Pulling fs layer 
+ bc01b986a545 Pulling fs layer 
+ 56af9fffdfa1 Pulling fs layer 
+ 41741ad8f18b Pulling fs layer 
+ cab0e189e71d Waiting 
+ 7bc04a78df3b Waiting 
+ 6c01c7b031f6 Pulling fs layer 
+ a7589d02dec6 Pulling fs layer 
+ 56af9fffdfa1 Waiting 
+ 9c65968cf2ec Waiting 
+ bc01b986a545 Waiting 
+ 2149995cda83 Waiting 
+ 6c01c7b031f6 Waiting 
+ 41741ad8f18b Waiting 
+ 5560a5ec5caf Waiting 
+ c5d30bae042e Downloading  1.321kB/1.321kB
+ c5d30bae042e Verifying Checksum 
+ c5d30bae042e Download complete 
+ 09a41098055b Downloading  64.94kB/6.443MB
+ 40748add9f4f Downloading  310.7kB/29.84MB
+ 09a41098055b Downloading  2.162MB/6.443MB
+ 09a41098055b Verifying Checksum 
+ 09a41098055b Download complete 
+ 40748add9f4f Downloading  7.159MB/29.84MB
+ cab0e189e71d Downloading  15.79kB/1.258MB
+ 40748add9f4f Downloading  18.99MB/29.84MB
+ cab0e189e71d Downloading   1.13MB/1.258MB
+ cab0e189e71d Downloading  1.258MB/1.258MB
+ cab0e189e71d Verifying Checksum 
+ cab0e189e71d Download complete 
+ 40748add9f4f Verifying Checksum 
+ 40748add9f4f Download complete 
+ 40748add9f4f Extracting  327.7kB/29.84MB
+ 5560a5ec5caf Downloading  97.71kB/8.204MB
+ 40748add9f4f Extracting  3.604MB/29.84MB
+ 5560a5ec5caf Downloading  2.949MB/8.204MB
+ 2149995cda83 Downloading  15.79kB/1.312MB
+ 5560a5ec5caf Verifying Checksum 
+ 5560a5ec5caf Download complete 
+ 7bc04a78df3b Downloading     116B/116B
+ 7bc04a78df3b Verifying Checksum 
+ 7bc04a78df3b Download complete 
+ 40748add9f4f Extracting  7.209MB/29.84MB
+ 2149995cda83 Downloading   1.13MB/1.312MB
+ 2149995cda83 Verifying Checksum 
+ 2149995cda83 Download complete 
+ 40748add9f4f Extracting  10.16MB/29.84MB
+ 9c65968cf2ec Downloading   3.14kB/3.14kB
+ 9c65968cf2ec Download complete 
+ 40748add9f4f Extracting  12.12MB/29.84MB
+ 56af9fffdfa1 Downloading    3.5kB/10.45kB
+ 56af9fffdfa1 Downloading  10.45kB/10.45kB
+ 56af9fffdfa1 Verifying Checksum 
+ 56af9fffdfa1 Download complete 
+ bc01b986a545 Downloading  540.7kB/120.2MB
+ 40748add9f4f Extracting  16.06MB/29.84MB
+ bc01b986a545 Downloading  9.157MB/120.2MB
+ 41741ad8f18b Downloading     167B/167B
+ 41741ad8f18b Verifying Checksum 
+ 41741ad8f18b Download complete 
+ 40748add9f4f Extracting  20.97MB/29.84MB
+ bc01b986a545 Downloading  21.54MB/120.2MB
+ 6c01c7b031f6 Downloading  3.501kB/6.1kB
+ 6c01c7b031f6 Downloading    6.1kB/6.1kB
+ 6c01c7b031f6 Verifying Checksum 
+ 6c01c7b031f6 Download complete 
+ 40748add9f4f Extracting  25.56MB/29.84MB
+ bc01b986a545 Downloading  33.39MB/120.2MB
+ a7589d02dec6 Downloading     183B/183B
+ a7589d02dec6 Verifying Checksum 
+ a7589d02dec6 Download complete 
+ 40748add9f4f Extracting  26.21MB/29.84MB
+ bc01b986a545 Downloading  45.24MB/120.2MB
+ 40748add9f4f Extracting  28.51MB/29.84MB
+ bc01b986a545 Downloading  57.09MB/120.2MB
+ bc01b986a545 Downloading  68.93MB/120.2MB
+ 40748add9f4f Extracting  29.16MB/29.84MB
+ bc01b986a545 Downloading  80.78MB/120.2MB
+ 40748add9f4f Extracting  29.84MB/29.84MB
+ 40748add9f4f Pull complete 
+ c5d30bae042e Extracting  1.321kB/1.321kB
+ c5d30bae042e Extracting  1.321kB/1.321kB
+ c5d30bae042e Pull complete 
+ 09a41098055b Extracting  65.54kB/6.443MB
+ bc01b986a545 Downloading  91.02MB/120.2MB
+ 09a41098055b Extracting  4.522MB/6.443MB
+ bc01b986a545 Downloading  102.9MB/120.2MB
+ 09a41098055b Extracting  6.443MB/6.443MB
+ 09a41098055b Pull complete 
+ cab0e189e71d Extracting  32.77kB/1.258MB
+ bc01b986a545 Downloading  114.2MB/120.2MB
+ cab0e189e71d Extracting  1.258MB/1.258MB
+ cab0e189e71d Extracting  1.258MB/1.258MB
+ cab0e189e71d Pull complete 
+ 5560a5ec5caf Extracting   98.3kB/8.204MB
+ bc01b986a545 Verifying Checksum 
+ bc01b986a545 Download complete 
+ 5560a5ec5caf Extracting  3.342MB/8.204MB
+ 5560a5ec5caf Extracting  4.817MB/8.204MB
+ 5560a5ec5caf Extracting  6.095MB/8.204MB
+ 5560a5ec5caf Extracting  8.159MB/8.204MB
+ 5560a5ec5caf Extracting  8.204MB/8.204MB
+ 5560a5ec5caf Pull complete 
+ 2149995cda83 Extracting  32.77kB/1.312MB
+ 2149995cda83 Extracting  1.312MB/1.312MB
+ 2149995cda83 Pull complete 
+ 7bc04a78df3b Extracting     116B/116B
+ 7bc04a78df3b Extracting     116B/116B
+ 7bc04a78df3b Pull complete 
+ 9c65968cf2ec Extracting   3.14kB/3.14kB
+ 9c65968cf2ec Extracting   3.14kB/3.14kB
+ 9c65968cf2ec Pull complete 
+ bc01b986a545 Extracting  557.1kB/120.2MB
+ bc01b986a545 Extracting  3.342MB/120.2MB
+ bc01b986a545 Extracting  7.799MB/120.2MB
+ bc01b986a545 Extracting  10.03MB/120.2MB
+ bc01b986a545 Extracting  12.81MB/120.2MB
+ bc01b986a545 Extracting   15.6MB/120.2MB
+ bc01b986a545 Extracting  18.38MB/120.2MB
+ bc01b986a545 Extracting  22.28MB/120.2MB
+ bc01b986a545 Extracting  23.95MB/120.2MB
+ bc01b986a545 Extracting  26.18MB/120.2MB
+ bc01b986a545 Extracting  28.41MB/120.2MB
+ bc01b986a545 Extracting  32.87MB/120.2MB
+ bc01b986a545 Extracting  37.32MB/120.2MB
+ bc01b986a545 Extracting  41.78MB/120.2MB
+ bc01b986a545 Extracting  45.68MB/120.2MB
+ bc01b986a545 Extracting  50.14MB/120.2MB
+ bc01b986a545 Extracting  54.59MB/120.2MB
+ bc01b986a545 Extracting  57.38MB/120.2MB
+ bc01b986a545 Extracting  59.05MB/120.2MB
+ bc01b986a545 Extracting  61.28MB/120.2MB
+ bc01b986a545 Extracting   63.5MB/120.2MB
+ bc01b986a545 Extracting  66.29MB/120.2MB
+ bc01b986a545 Extracting  70.75MB/120.2MB
+ bc01b986a545 Extracting   75.2MB/120.2MB
+ bc01b986a545 Extracting  78.54MB/120.2MB
+ bc01b986a545 Extracting  81.89MB/120.2MB
+ bc01b986a545 Extracting  85.79MB/120.2MB
+ bc01b986a545 Extracting  90.24MB/120.2MB
+ bc01b986a545 Extracting   94.7MB/120.2MB
+ bc01b986a545 Extracting   98.6MB/120.2MB
+ bc01b986a545 Extracting  100.3MB/120.2MB
+ bc01b986a545 Extracting  103.1MB/120.2MB
+ bc01b986a545 Extracting  105.8MB/120.2MB
+ bc01b986a545 Extracting  107.5MB/120.2MB
+ bc01b986a545 Extracting  109.7MB/120.2MB
+ bc01b986a545 Extracting    112MB/120.2MB
+ bc01b986a545 Extracting  114.2MB/120.2MB
+ bc01b986a545 Extracting  115.9MB/120.2MB
+ bc01b986a545 Extracting    117MB/120.2MB
+ bc01b986a545 Extracting  118.7MB/120.2MB
+ bc01b986a545 Extracting  119.8MB/120.2MB
+ bc01b986a545 Extracting  120.2MB/120.2MB
+ bc01b986a545 Pull complete 
+ 56af9fffdfa1 Extracting  10.45kB/10.45kB
+ 56af9fffdfa1 Extracting  10.45kB/10.45kB
+ 56af9fffdfa1 Pull complete 
+ 41741ad8f18b Extracting     167B/167B
+ 41741ad8f18b Extracting     167B/167B
+ 41741ad8f18b Pull complete 
+ 6c01c7b031f6 Extracting    6.1kB/6.1kB
+ 6c01c7b031f6 Extracting    6.1kB/6.1kB
+ 6c01c7b031f6 Pull complete 
+ a7589d02dec6 Extracting     183B/183B
+ a7589d02dec6 Extracting     183B/183B
+ a7589d02dec6 Pull complete 
+ bench-source Pulled 
+Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [bench-target internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.28kB done
+#1 DONE 0.0s
+
+#2 [bench-target internal] load metadata for docker.io/library/postgres:17
+#2 DONE 0.0s
+
+#3 [bench-target internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [bench-target internal] load build context
+#4 transferring context: 847B done
+#4 DONE 0.0s
+
+#5 [bench-target 1/4] FROM docker.io/library/postgres:17
+#5 DONE 0.0s
+
+#6 [bench-target 2/4] RUN apt-get update && apt-get install -qy --no-install-recommends       openjdk-21-jdk-headless git make gcc libc6-dev curl ca-certificates postgresql-server-dev-17  && rm -rf /var/lib/apt/lists/*  && ln -s "$(dirname "$(find /usr/lib/jvm -name libjvm.so | head -1)")/libjvm.so" /usr/lib/libjvm.so  && mkdir -p /opt/jdbc && curl -fsSL -o /opt/jdbc/postgresql-42.7.4.jar https://jdbc.postgresql.org/download/postgresql-42.7.4.jar  && git clone https://github.com/pgspider/jdbc_fdw.git /jdbc_fdw && cd /jdbc_fdw && git checkout "02f245b99fe9d574ac4e74c3ebd5039f551bf9fd"
+#6 0.525 Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+#6 0.568 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#6 0.581 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#6 0.618 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9,679 kB]
+#6 0.744 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1,108 B]
+#6 0.745 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [315 kB]
+#6 0.877 Get:7 http://apt.postgresql.org/pub/repos/apt trixie-pgdg InRelease [241 kB]
+#6 0.959 Get:8 http://apt.postgresql.org/pub/repos/apt trixie-pgdg/main amd64 Packages [1,324 kB]
+#6 1.007 Get:9 http://apt.postgresql.org/pub/repos/apt trixie-pgdg/17 amd64 Packages [7,512 B]
+#6 1.808 Fetched 11.8 MB in 2s (7,515 kB/s)
+#6 1.808 Reading package lists...
+#6 2.424 Reading package lists...
+#6 3.023 Building dependency tree...
+#6 3.144 Reading state information...
+#6 3.299 The following additional packages will be installed:
+#6 3.299   binutils binutils-common binutils-x86-64-linux-gnu ca-certificates-java
+#6 3.299   clang-19 cpp cpp-14 cpp-14-x86-64-linux-gnu cpp-x86-64-linux-gnu gcc-14
+#6 3.299   gcc-14-x86-64-linux-gnu gcc-x86-64-linux-gnu git-man java-common libasan8
+#6 3.299   libatomic1 libbinutils libbrotli1 libc-dev-bin libcc1-0
+#6 3.299   libclang-common-19-dev libclang-cpp19 libclang1-19 libcrypt-dev
+#6 3.299   libctf-nobfd0 libctf0 libcurl3t64-gnutls libcurl4t64 liberror-perl libexpat1
+#6 3.299   libffi-dev libgc1 libgcc-14-dev libgomp1 libgprofng0 libhwasan0 libisl23
+#6 3.299   libitm1 libjansson4 libjpeg62-turbo liblcms2-2 liblsan0 libmpc3 libmpfr6
+#6 3.299   libncurses-dev libncurses6 libnghttp2-14 libnghttp3-9 libngtcp2-16
+#6 3.299   libngtcp2-crypto-gnutls8 libnspr4 libnss3 libobjc-14-dev libobjc4
+#6 3.299   libpcsclite1 libpfm4 libpq-dev libpsl5t64 libpython3-stdlib
+#6 3.300   libpython3.13-minimal libpython3.13-stdlib libquadmath0 librtmp1 libsframe1
+#6 3.300   libssh2-1t64 libssl-dev libstdc++-14-dev libtsan2 libubsan1 libxml2-dev
+#6 3.300   libyaml-0-2 libz3-dev linux-libc-dev llvm-19 llvm-19-dev
+#6 3.300   llvm-19-linker-tools llvm-19-runtime llvm-19-tools media-types
+#6 3.300   openjdk-21-jre-headless python3 python3-minimal python3-pygments
+#6 3.300   python3-yaml python3.13 python3.13-minimal rpcsvc-proto
+#6 3.301 Suggested packages:
+#6 3.301   binutils-doc gprofng-gui binutils-gold clang-19-doc wasi-libc cpp-doc
+#6 3.301   gcc-14-locales cpp-14-doc gcc-multilib manpages-dev autoconf automake
+#6 3.301   libtool flex bison gdb gcc-doc gcc-14-multilib gcc-14-doc
+#6 3.301   gdb-x86-64-linux-gnu gettext-base git-doc git-email git-gui gitk gitweb
+#6 3.301   git-cvs git-mediawiki git-svn default-jre libc-devtools glibc-doc
+#6 3.301   liblcms2-utils ncurses-doc pcscd postgresql-doc-19 libssl-doc
+#6 3.301   libstdc++-14-doc pkg-config llvm-19-doc make-doc openjdk-21-demo
+#6 3.301   openjdk-21-source libnss-mdns fonts-dejavu-extra fonts-ipafont-gothic
+#6 3.301   fonts-ipafont-mincho fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic
+#6 3.301   python3-doc python3-tk python3-venv python-pygments-doc ttf-bitstream-vera
+#6 3.301   python3.13-venv python3.13-doc binfmt-support
+#6 3.301 Recommended packages:
+#6 3.301   clang-tools-19 bash-completion patch ssh-client manpages manpages-dev
+#6 3.301   libclang-rt-19-dev libgpm2 publicsuffix libcups2t64 libfontconfig1
+#6 3.301   libfreetype6 libharfbuzz0b libasound2t64
+#6 3.727 The following NEW packages will be installed:
+#6 3.727   binutils binutils-common binutils-x86-64-linux-gnu ca-certificates
+#6 3.727   ca-certificates-java clang-19 cpp cpp-14 cpp-14-x86-64-linux-gnu
+#6 3.728   cpp-x86-64-linux-gnu curl gcc gcc-14 gcc-14-x86-64-linux-gnu
+#6 3.728   gcc-x86-64-linux-gnu git git-man java-common libasan8 libatomic1 libbinutils
+#6 3.728   libbrotli1 libc-dev-bin libc6-dev libcc1-0 libclang-common-19-dev
+#6 3.728   libclang-cpp19 libclang1-19 libcrypt-dev libctf-nobfd0 libctf0
+#6 3.728   libcurl3t64-gnutls libcurl4t64 liberror-perl libexpat1 libffi-dev libgc1
+#6 3.728   libgcc-14-dev libgomp1 libgprofng0 libhwasan0 libisl23 libitm1 libjansson4
+#6 3.728   libjpeg62-turbo liblcms2-2 liblsan0 libmpc3 libmpfr6 libncurses-dev
+#6 3.728   libncurses6 libnghttp2-14 libnghttp3-9 libngtcp2-16 libngtcp2-crypto-gnutls8
+#6 3.728   libnspr4 libnss3 libobjc-14-dev libobjc4 libpcsclite1 libpfm4 libpq-dev
+#6 3.728   libpsl5t64 libpython3-stdlib libpython3.13-minimal libpython3.13-stdlib
+#6 3.729   libquadmath0 librtmp1 libsframe1 libssh2-1t64 libssl-dev libstdc++-14-dev
+#6 3.729   libtsan2 libubsan1 libxml2-dev libyaml-0-2 libz3-dev linux-libc-dev llvm-19
+#6 3.729   llvm-19-dev llvm-19-linker-tools llvm-19-runtime llvm-19-tools make
+#6 3.729   media-types openjdk-21-jdk-headless openjdk-21-jre-headless
+#6 3.729   postgresql-server-dev-17 python3 python3-minimal python3-pygments
+#6 3.729   python3-yaml python3.13 python3.13-minimal rpcsvc-proto
+#6 3.798 0 upgraded, 95 newly installed, 0 to remove and 4 not upgraded.
+#6 3.798 Need to get 298 MB of archives.
+#6 3.798 After this operation, 1,236 MB of additional disk space will be used.
+#6 3.798 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#6 3.798 Get:2 http://apt.postgresql.org/pub/repos/apt trixie-pgdg/main amd64 libpq-dev amd64 19.0-2.pgdg13+1 [169 kB]
+#6 3.839 Get:3 http://deb.debian.org/debian trixie/main amd64 libpython3.13-minimal amd64 3.13.5-2+deb13u5 [863 kB]
+#6 3.840 Get:4 http://apt.postgresql.org/pub/repos/apt trixie-pgdg/main amd64 postgresql-server-dev-17 amd64 17.12-1.pgdg13+1 [1,354 kB]
+#6 3.872 Get:5 http://deb.debian.org/debian trixie/main amd64 python3.13-minimal amd64 3.13.5-2+deb13u5 [2,225 kB]
+#6 3.897 Get:6 http://deb.debian.org/debian trixie/main amd64 python3-minimal amd64 3.13.5-1 [27.2 kB]
+#6 3.897 Get:7 http://deb.debian.org/debian trixie/main amd64 media-types all 13.0.0 [29.3 kB]
+#6 3.898 Get:8 http://deb.debian.org/debian trixie/main amd64 libpython3.13-stdlib amd64 3.13.5-2+deb13u5 [1,959 kB]
+#6 3.910 Get:9 http://deb.debian.org/debian trixie/main amd64 python3.13 amd64 3.13.5-2+deb13u5 [757 kB]
+#6 3.915 Get:10 http://deb.debian.org/debian trixie/main amd64 libpython3-stdlib amd64 3.13.5-1 [10.2 kB]
+#6 3.915 Get:11 http://deb.debian.org/debian trixie/main amd64 python3 amd64 3.13.5-1 [28.2 kB]
+#6 3.916 Get:12 http://deb.debian.org/debian trixie/main amd64 ca-certificates all 20250419+deb13u1 [161 kB]
+#6 3.917 Get:13 http://deb.debian.org/debian trixie/main amd64 libsframe1 amd64 2.44-3 [78.4 kB]
+#6 3.918 Get:14 http://deb.debian.org/debian trixie/main amd64 binutils-common amd64 2.44-3 [2,509 kB]
+#6 3.932 Get:15 http://deb.debian.org/debian trixie/main amd64 libbinutils amd64 2.44-3 [534 kB]
+#6 3.936 Get:16 http://deb.debian.org/debian trixie/main amd64 libgprofng0 amd64 2.44-3 [808 kB]
+#6 3.940 Get:17 http://deb.debian.org/debian trixie/main amd64 libctf-nobfd0 amd64 2.44-3 [156 kB]
+#6 3.942 Get:18 http://deb.debian.org/debian trixie/main amd64 libctf0 amd64 2.44-3 [88.6 kB]
+#6 3.943 Get:19 http://deb.debian.org/debian trixie/main amd64 libjansson4 amd64 2.14-2+b3 [39.8 kB]
+#6 3.944 Get:20 http://deb.debian.org/debian trixie/main amd64 binutils-x86-64-linux-gnu amd64 2.44-3 [1,014 kB]
+#6 3.949 Get:21 http://deb.debian.org/debian trixie/main amd64 binutils amd64 2.44-3 [265 kB]
+#6 3.951 Get:22 http://deb.debian.org/debian trixie/main amd64 ca-certificates-java all 20240118 [11.6 kB]
+#6 3.959 Get:23 http://deb.debian.org/debian trixie/main amd64 libclang-cpp19 amd64 1:19.1.7-3+b1 [13.2 MB]
+#6 4.045 Get:24 http://deb.debian.org/debian trixie/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+#6 4.046 Get:25 http://deb.debian.org/debian trixie/main amd64 libitm1 amd64 14.2.0-19 [26.0 kB]
+#6 4.047 Get:26 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9,308 B]
+#6 4.047 Get:27 http://deb.debian.org/debian trixie/main amd64 libasan8 amd64 14.2.0-19 [2,725 kB]
+#6 4.067 Get:28 http://deb.debian.org/debian trixie/main amd64 liblsan0 amd64 14.2.0-19 [1,204 kB]
+#6 4.074 Get:29 http://deb.debian.org/debian trixie/main amd64 libtsan2 amd64 14.2.0-19 [2,460 kB]
+#6 4.089 Get:30 http://deb.debian.org/debian trixie/main amd64 libubsan1 amd64 14.2.0-19 [1,074 kB]
+#6 4.095 Get:31 http://deb.debian.org/debian trixie/main amd64 libhwasan0 amd64 14.2.0-19 [1,488 kB]
+#6 4.104 Get:32 http://deb.debian.org/debian trixie/main amd64 libquadmath0 amd64 14.2.0-19 [145 kB]
+#6 4.106 Get:33 http://deb.debian.org/debian trixie/main amd64 libgcc-14-dev amd64 14.2.0-19 [2,672 kB]
+#6 4.121 Get:34 http://deb.debian.org/debian trixie/main amd64 libc-dev-bin amd64 2.41-12+deb13u5 [60.5 kB]
+#6 4.134 Get:35 http://deb.debian.org/debian-security trixie-security/main amd64 linux-libc-dev all 6.12.118-1 [3,102 kB]
+#6 4.150 Get:36 http://deb.debian.org/debian trixie/main amd64 libcrypt-dev amd64 1:4.4.38-1 [119 kB]
+#6 4.151 Get:37 http://deb.debian.org/debian trixie/main amd64 rpcsvc-proto amd64 1.4.3-1 [63.3 kB]
+#6 4.152 Get:38 http://deb.debian.org/debian trixie/main amd64 libc6-dev amd64 2.41-12+deb13u5 [1,991 kB]
+#6 4.163 Get:39 http://deb.debian.org/debian trixie/main amd64 libstdc++-14-dev amd64 14.2.0-19 [2,376 kB]
+#6 4.185 Get:40 http://deb.debian.org/debian trixie/main amd64 libgc1 amd64 1:8.2.8-1 [247 kB]
+#6 4.188 Get:41 http://deb.debian.org/debian trixie/main amd64 libobjc4 amd64 14.2.0-19 [43.3 kB]
+#6 4.188 Get:42 http://deb.debian.org/debian trixie/main amd64 libobjc-14-dev amd64 14.2.0-19 [173 kB]
+#6 4.190 Get:43 http://deb.debian.org/debian trixie/main amd64 libclang-common-19-dev amd64 1:19.1.7-3+b1 [740 kB]
+#6 4.203 Get:44 http://deb.debian.org/debian trixie/main amd64 llvm-19-linker-tools amd64 1:19.1.7-3+b1 [1,263 kB]
+#6 4.219 Get:45 http://deb.debian.org/debian trixie/main amd64 libclang1-19 amd64 1:19.1.7-3+b1 [7,623 kB]
+#6 4.264 Get:46 http://deb.debian.org/debian trixie/main amd64 clang-19 amd64 1:19.1.7-3+b1 [117 kB]
+#6 4.265 Get:47 http://deb.debian.org/debian trixie/main amd64 libisl23 amd64 0.27-1 [659 kB]
+#6 4.276 Get:48 http://deb.debian.org/debian trixie/main amd64 libmpfr6 amd64 4.2.2-1 [729 kB]
+#6 4.282 Get:49 http://deb.debian.org/debian trixie/main amd64 libmpc3 amd64 1.3.1-1+b3 [52.2 kB]
+#6 4.283 Get:50 http://deb.debian.org/debian trixie/main amd64 cpp-14-x86-64-linux-gnu amd64 14.2.0-19 [11.0 MB]
+#6 4.352 Get:51 http://deb.debian.org/debian trixie/main amd64 cpp-14 amd64 14.2.0-19 [1,280 B]
+#6 4.352 Get:52 http://deb.debian.org/debian trixie/main amd64 cpp-x86-64-linux-gnu amd64 4:14.2.0-1 [4,840 B]
+#6 4.352 Get:53 http://deb.debian.org/debian trixie/main amd64 cpp amd64 4:14.2.0-1 [1,568 B]
+#6 4.360 Get:54 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#6 4.363 Get:55 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+#6 4.363 Get:56 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#6 4.364 Get:57 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#6 4.372 Get:58 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#6 4.373 Get:59 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+#6 4.376 Get:60 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+#6 4.380 Get:61 http://deb.debian.org/debian trixie/main amd64 curl amd64 8.14.1-2+deb13u7 [270 kB]
+#6 4.383 Get:62 http://deb.debian.org/debian trixie/main amd64 libcc1-0 amd64 14.2.0-19 [42.8 kB]
+#6 4.392 Get:63 http://deb.debian.org/debian trixie/main amd64 gcc-14-x86-64-linux-gnu amd64 14.2.0-19 [21.4 MB]
+#6 4.540 Get:64 http://deb.debian.org/debian trixie/main amd64 gcc-14 amd64 14.2.0-19 [540 kB]
+#6 4.544 Get:65 http://deb.debian.org/debian trixie/main amd64 gcc-x86-64-linux-gnu amd64 4:14.2.0-1 [1,436 B]
+#6 4.545 Get:66 http://deb.debian.org/debian trixie/main amd64 gcc amd64 4:14.2.0-1 [5,136 B]
+#6 4.554 Get:67 http://deb.debian.org/debian trixie/main amd64 libngtcp2-16 amd64 1.11.0-1+deb13u1 [132 kB]
+#6 4.555 Get:68 http://deb.debian.org/debian trixie/main amd64 libngtcp2-crypto-gnutls8 amd64 1.11.0-1+deb13u1 [29.5 kB]
+#6 4.556 Get:69 http://deb.debian.org/debian trixie/main amd64 libcurl3t64-gnutls amd64 8.14.1-2+deb13u7 [385 kB]
+#6 4.559 Get:70 http://deb.debian.org/debian trixie/main amd64 liberror-perl all 0.17030-1 [26.9 kB]
+#6 4.564 Get:71 http://deb.debian.org/debian trixie/main amd64 git-man all 1:2.47.3-0+deb13u1 [2,205 kB]
+#6 4.582 Get:72 http://deb.debian.org/debian trixie/main amd64 git amd64 1:2.47.3-0+deb13u1 [8,862 kB]
+#6 4.634 Get:73 http://deb.debian.org/debian trixie/main amd64 java-common all 0.76 [6,776 B]
+#6 4.634 Get:74 http://deb.debian.org/debian trixie/main amd64 libffi-dev amd64 3.4.8-2 [61.1 kB]
+#6 4.634 Get:75 http://deb.debian.org/debian trixie/main amd64 libjpeg62-turbo amd64 1:2.1.5-4 [168 kB]
+#6 4.652 Get:76 http://deb.debian.org/debian trixie/main amd64 liblcms2-2 amd64 2.16-2+deb13u2 [160 kB]
+#6 4.676 Get:77 http://deb.debian.org/debian trixie/main amd64 libncurses6 amd64 6.5+20250216-2 [105 kB]
+#6 4.677 Get:78 http://deb.debian.org/debian trixie/main amd64 libncurses-dev amd64 6.5+20250216-2 [353 kB]
+#6 4.692 Get:79 http://deb.debian.org/debian trixie/main amd64 libnspr4 amd64 2:4.36-1 [110 kB]
+#6 4.693 Get:80 http://deb.debian.org/debian trixie/main amd64 libnss3 amd64 2:3.110-1+deb13u5 [1,393 kB]
+#6 4.704 Get:81 http://deb.debian.org/debian trixie/main amd64 libpcsclite1 amd64 2.3.3-1 [55.2 kB]
+#6 4.711 Get:82 http://deb.debian.org/debian trixie/main amd64 libpfm4 amd64 4.13.0+git99-gc5587f9-1 [371 kB]
+#6 4.714 Get:83 http://deb.debian.org/debian trixie/main amd64 libssl-dev amd64 3.5.9-1~deb13u1 [2,976 kB]
+#6 4.746 Get:84 http://deb.debian.org/debian trixie/main amd64 libxml2-dev amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [795 kB]
+#6 4.751 Get:85 http://deb.debian.org/debian trixie/main amd64 libyaml-0-2 amd64 0.2.5-2 [52.5 kB]
+#6 4.751 Get:86 http://deb.debian.org/debian trixie/main amd64 libz3-dev amd64 4.13.3-1 [107 kB]
+#6 4.764 Get:87 http://deb.debian.org/debian trixie/main amd64 llvm-19-runtime amd64 1:19.1.7-3+b1 [551 kB]
+#6 4.781 Get:88 http://deb.debian.org/debian trixie/main amd64 llvm-19 amd64 1:19.1.7-3+b1 [16.4 MB]
+#6 4.895 Get:89 http://deb.debian.org/debian trixie/main amd64 python3-pygments all 2.18.0+dfsg-2+deb13u1 [836 kB]
+#6 4.910 Get:90 http://deb.debian.org/debian trixie/main amd64 python3-yaml amd64 6.0.2-1+b2 [136 kB]
+#6 4.925 Get:91 http://deb.debian.org/debian trixie/main amd64 llvm-19-tools amd64 1:19.1.7-3+b1 [511 kB]
+#6 4.940 Get:92 http://deb.debian.org/debian trixie/main amd64 llvm-19-dev amd64 1:19.1.7-3+b1 [43.1 MB]
+#6 5.275 Get:93 http://deb.debian.org/debian trixie/main amd64 make amd64 4.4.1-2 [463 kB]
+#6 5.281 Get:94 http://deb.debian.org/debian-security trixie-security/main amd64 openjdk-21-jre-headless amd64 21.0.13.1+2-1~deb13u1 [42.0 MB]
+#6 5.562 Get:95 http://deb.debian.org/debian-security trixie-security/main amd64 openjdk-21-jdk-headless amd64 21.0.13.1+2-1~deb13u1 [83.2 MB]
+#6 6.299 debconf: unable to initialize frontend: Dialog
+#6 6.299 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 6.299 debconf: falling back to frontend: Readline
+#6 6.308 debconf: unable to initialize frontend: Readline
+#6 6.308 debconf: (This frontend requires a controlling tty.)
+#6 6.308 debconf: falling back to frontend: Teletype
+#6 6.314 debconf: unable to initialize frontend: Teletype
+#6 6.314 debconf: (This frontend requires a controlling tty.)
+#6 6.314 debconf: falling back to frontend: Noninteractive
+#6 8.671 Preconfiguring packages ...
+#6 8.736 Fetched 298 MB in 2s (124 MB/s)
+#6 8.756 Selecting previously unselected package libexpat1:amd64.
+#6 8.756 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12421 files and directories currently installed.)
+#6 8.763 Preparing to unpack .../libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#6 8.765 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#6 8.798 Selecting previously unselected package libpython3.13-minimal:amd64.
+#6 8.801 Preparing to unpack .../libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb ...
+#6 8.802 Unpacking libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
+#6 8.870 Selecting previously unselected package python3.13-minimal.
+#6 8.873 Preparing to unpack .../python3.13-minimal_3.13.5-2+deb13u5_amd64.deb ...
+#6 8.879 Unpacking python3.13-minimal (3.13.5-2+deb13u5) ...
+#6 9.015 Setting up libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
+#6 9.020 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#6 9.021 Setting up python3.13-minimal (3.13.5-2+deb13u5) ...
+#6 9.774 Selecting previously unselected package python3-minimal.
+#6 9.774 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12754 files and directories currently installed.)
+#6 9.781 Preparing to unpack .../python3-minimal_3.13.5-1_amd64.deb ...
+#6 9.782 Unpacking python3-minimal (3.13.5-1) ...
+#6 9.802 Selecting previously unselected package media-types.
+#6 9.804 Preparing to unpack .../media-types_13.0.0_all.deb ...
+#6 9.805 Unpacking media-types (13.0.0) ...
+#6 9.826 Selecting previously unselected package libpython3.13-stdlib:amd64.
+#6 9.829 Preparing to unpack .../libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb ...
+#6 9.830 Unpacking libpython3.13-stdlib:amd64 (3.13.5-2+deb13u5) ...
+#6 9.950 Selecting previously unselected package python3.13.
+#6 9.953 Preparing to unpack .../python3.13_3.13.5-2+deb13u5_amd64.deb ...
+#6 9.954 Unpacking python3.13 (3.13.5-2+deb13u5) ...
+#6 9.985 Selecting previously unselected package libpython3-stdlib:amd64.
+#6 9.989 Preparing to unpack .../libpython3-stdlib_3.13.5-1_amd64.deb ...
+#6 9.989 Unpacking libpython3-stdlib:amd64 (3.13.5-1) ...
+#6 10.01 Setting up python3-minimal (3.13.5-1) ...
+#6 10.17 Selecting previously unselected package python3.
+#6 10.17 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 13208 files and directories currently installed.)
+#6 10.18 Preparing to unpack .../00-python3_3.13.5-1_amd64.deb ...
+#6 10.18 Unpacking python3 (3.13.5-1) ...
+#6 10.21 Selecting previously unselected package ca-certificates.
+#6 10.21 Preparing to unpack .../01-ca-certificates_20250419+deb13u1_all.deb ...
+#6 10.21 Unpacking ca-certificates (20250419+deb13u1) ...
+#6 10.25 Selecting previously unselected package libsframe1:amd64.
+#6 10.25 Preparing to unpack .../02-libsframe1_2.44-3_amd64.deb ...
+#6 10.25 Unpacking libsframe1:amd64 (2.44-3) ...
+#6 10.27 Selecting previously unselected package binutils-common:amd64.
+#6 10.28 Preparing to unpack .../03-binutils-common_2.44-3_amd64.deb ...
+#6 10.28 Unpacking binutils-common:amd64 (2.44-3) ...
+#6 10.44 Selecting previously unselected package libbinutils:amd64.
+#6 10.44 Preparing to unpack .../04-libbinutils_2.44-3_amd64.deb ...
+#6 10.44 Unpacking libbinutils:amd64 (2.44-3) ...
+#6 10.49 Selecting previously unselected package libgprofng0:amd64.
+#6 10.50 Preparing to unpack .../05-libgprofng0_2.44-3_amd64.deb ...
+#6 10.50 Unpacking libgprofng0:amd64 (2.44-3) ...
+#6 10.56 Selecting previously unselected package libctf-nobfd0:amd64.
+#6 10.57 Preparing to unpack .../06-libctf-nobfd0_2.44-3_amd64.deb ...
+#6 10.57 Unpacking libctf-nobfd0:amd64 (2.44-3) ...
+#6 10.60 Selecting previously unselected package libctf0:amd64.
+#6 10.60 Preparing to unpack .../07-libctf0_2.44-3_amd64.deb ...
+#6 10.60 Unpacking libctf0:amd64 (2.44-3) ...
+#6 10.63 Selecting previously unselected package libjansson4:amd64.
+#6 10.63 Preparing to unpack .../08-libjansson4_2.14-2+b3_amd64.deb ...
+#6 10.63 Unpacking libjansson4:amd64 (2.14-2+b3) ...
+#6 10.66 Selecting previously unselected package binutils-x86-64-linux-gnu.
+#6 10.66 Preparing to unpack .../09-binutils-x86-64-linux-gnu_2.44-3_amd64.deb ...
+#6 10.66 Unpacking binutils-x86-64-linux-gnu (2.44-3) ...
+#6 10.75 Selecting previously unselected package binutils.
+#6 10.76 Preparing to unpack .../10-binutils_2.44-3_amd64.deb ...
+#6 10.76 Unpacking binutils (2.44-3) ...
+#6 10.80 Selecting previously unselected package ca-certificates-java.
+#6 10.80 Preparing to unpack .../11-ca-certificates-java_20240118_all.deb ...
+#6 10.80 Unpacking ca-certificates-java (20240118) ...
+#6 10.82 Selecting previously unselected package libclang-cpp19.
+#6 10.83 Preparing to unpack .../12-libclang-cpp19_1%3a19.1.7-3+b1_amd64.deb ...
+#6 10.83 Unpacking libclang-cpp19 (1:19.1.7-3+b1) ...
+#6 11.21 Selecting previously unselected package libgomp1:amd64.
+#6 11.21 Preparing to unpack .../13-libgomp1_14.2.0-19_amd64.deb ...
+#6 11.21 Unpacking libgomp1:amd64 (14.2.0-19) ...
+#6 11.25 Selecting previously unselected package libitm1:amd64.
+#6 11.25 Preparing to unpack .../14-libitm1_14.2.0-19_amd64.deb ...
+#6 11.25 Unpacking libitm1:amd64 (14.2.0-19) ...
+#6 11.27 Selecting previously unselected package libatomic1:amd64.
+#6 11.28 Preparing to unpack .../15-libatomic1_14.2.0-19_amd64.deb ...
+#6 11.28 Unpacking libatomic1:amd64 (14.2.0-19) ...
+#6 11.30 Selecting previously unselected package libasan8:amd64.
+#6 11.30 Preparing to unpack .../16-libasan8_14.2.0-19_amd64.deb ...
+#6 11.30 Unpacking libasan8:amd64 (14.2.0-19) ...
+#6 11.47 Selecting previously unselected package liblsan0:amd64.
+#6 11.47 Preparing to unpack .../17-liblsan0_14.2.0-19_amd64.deb ...
+#6 11.48 Unpacking liblsan0:amd64 (14.2.0-19) ...
+#6 11.56 Selecting previously unselected package libtsan2:amd64.
+#6 11.57 Preparing to unpack .../18-libtsan2_14.2.0-19_amd64.deb ...
+#6 11.57 Unpacking libtsan2:amd64 (14.2.0-19) ...
+#6 11.72 Selecting previously unselected package libubsan1:amd64.
+#6 11.72 Preparing to unpack .../19-libubsan1_14.2.0-19_amd64.deb ...
+#6 11.72 Unpacking libubsan1:amd64 (14.2.0-19) ...
+#6 11.80 Selecting previously unselected package libhwasan0:amd64.
+#6 11.80 Preparing to unpack .../20-libhwasan0_14.2.0-19_amd64.deb ...
+#6 11.80 Unpacking libhwasan0:amd64 (14.2.0-19) ...
+#6 11.91 Selecting previously unselected package libquadmath0:amd64.
+#6 11.91 Preparing to unpack .../21-libquadmath0_14.2.0-19_amd64.deb ...
+#6 11.91 Unpacking libquadmath0:amd64 (14.2.0-19) ...
+#6 11.94 Selecting previously unselected package libgcc-14-dev:amd64.
+#6 11.95 Preparing to unpack .../22-libgcc-14-dev_14.2.0-19_amd64.deb ...
+#6 11.95 Unpacking libgcc-14-dev:amd64 (14.2.0-19) ...
+#6 12.09 Selecting previously unselected package libc-dev-bin.
+#6 12.09 Preparing to unpack .../23-libc-dev-bin_2.41-12+deb13u5_amd64.deb ...
+#6 12.09 Unpacking libc-dev-bin (2.41-12+deb13u5) ...
+#6 12.12 Selecting previously unselected package linux-libc-dev.
+#6 12.12 Preparing to unpack .../24-linux-libc-dev_6.12.118-1_all.deb ...
+#6 12.12 Unpacking linux-libc-dev (6.12.118-1) ...
+#6 12.31 Selecting previously unselected package libcrypt-dev:amd64.
+#6 12.31 Preparing to unpack .../25-libcrypt-dev_1%3a4.4.38-1_amd64.deb ...
+#6 12.32 Unpacking libcrypt-dev:amd64 (1:4.4.38-1) ...
+#6 12.35 Selecting previously unselected package rpcsvc-proto.
+#6 12.35 Preparing to unpack .../26-rpcsvc-proto_1.4.3-1_amd64.deb ...
+#6 12.35 Unpacking rpcsvc-proto (1.4.3-1) ...
+#6 12.38 Selecting previously unselected package libc6-dev:amd64.
+#6 12.38 Preparing to unpack .../27-libc6-dev_2.41-12+deb13u5_amd64.deb ...
+#6 12.38 Unpacking libc6-dev:amd64 (2.41-12+deb13u5) ...
+#6 12.51 Selecting previously unselected package libstdc++-14-dev:amd64.
+#6 12.52 Preparing to unpack .../28-libstdc++-14-dev_14.2.0-19_amd64.deb ...
+#6 12.52 Unpacking libstdc++-14-dev:amd64 (14.2.0-19) ...
+#6 12.68 Selecting previously unselected package libgc1:amd64.
+#6 12.68 Preparing to unpack .../29-libgc1_1%3a8.2.8-1_amd64.deb ...
+#6 12.68 Unpacking libgc1:amd64 (1:8.2.8-1) ...
+#6 12.71 Selecting previously unselected package libobjc4:amd64.
+#6 12.72 Preparing to unpack .../30-libobjc4_14.2.0-19_amd64.deb ...
+#6 12.72 Unpacking libobjc4:amd64 (14.2.0-19) ...
+#6 12.74 Selecting previously unselected package libobjc-14-dev:amd64.
+#6 12.74 Preparing to unpack .../31-libobjc-14-dev_14.2.0-19_amd64.deb ...
+#6 12.74 Unpacking libobjc-14-dev:amd64 (14.2.0-19) ...
+#6 12.78 Selecting previously unselected package libclang-common-19-dev:amd64.
+#6 12.79 Preparing to unpack .../32-libclang-common-19-dev_1%3a19.1.7-3+b1_amd64.deb ...
+#6 12.79 Unpacking libclang-common-19-dev:amd64 (1:19.1.7-3+b1) ...
+#6 12.87 Selecting previously unselected package llvm-19-linker-tools.
+#6 12.87 Preparing to unpack .../33-llvm-19-linker-tools_1%3a19.1.7-3+b1_amd64.deb ...
+#6 12.87 Unpacking llvm-19-linker-tools (1:19.1.7-3+b1) ...
+#6 12.96 Selecting previously unselected package libclang1-19.
+#6 12.96 Preparing to unpack .../34-libclang1-19_1%3a19.1.7-3+b1_amd64.deb ...
+#6 12.96 Unpacking libclang1-19 (1:19.1.7-3+b1) ...
+#6 13.28 Selecting previously unselected package clang-19.
+#6 13.29 Preparing to unpack .../35-clang-19_1%3a19.1.7-3+b1_amd64.deb ...
+#6 13.29 Unpacking clang-19 (1:19.1.7-3+b1) ...
+#6 13.32 Selecting previously unselected package libisl23:amd64.
+#6 13.33 Preparing to unpack .../36-libisl23_0.27-1_amd64.deb ...
+#6 13.33 Unpacking libisl23:amd64 (0.27-1) ...
+#6 13.38 Selecting previously unselected package libmpfr6:amd64.
+#6 13.38 Preparing to unpack .../37-libmpfr6_4.2.2-1_amd64.deb ...
+#6 13.39 Unpacking libmpfr6:amd64 (4.2.2-1) ...
+#6 13.43 Selecting previously unselected package libmpc3:amd64.
+#6 13.44 Preparing to unpack .../38-libmpc3_1.3.1-1+b3_amd64.deb ...
+#6 13.44 Unpacking libmpc3:amd64 (1.3.1-1+b3) ...
+#6 13.46 Selecting previously unselected package cpp-14-x86-64-linux-gnu.
+#6 13.46 Preparing to unpack .../39-cpp-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+#6 13.46 Unpacking cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+#6 13.93 Selecting previously unselected package cpp-14.
+#6 13.93 Preparing to unpack .../40-cpp-14_14.2.0-19_amd64.deb ...
+#6 13.93 Unpacking cpp-14 (14.2.0-19) ...
+#6 13.95 Selecting previously unselected package cpp-x86-64-linux-gnu.
+#6 13.95 Preparing to unpack .../41-cpp-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+#6 13.95 Unpacking cpp-x86-64-linux-gnu (4:14.2.0-1) ...
+#6 13.97 Selecting previously unselected package cpp.
+#6 13.98 Preparing to unpack .../42-cpp_4%3a14.2.0-1_amd64.deb ...
+#6 13.98 Unpacking cpp (4:14.2.0-1) ...
+#6 14.00 Selecting previously unselected package libbrotli1:amd64.
+#6 14.01 Preparing to unpack .../43-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#6 14.01 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#6 14.05 Selecting previously unselected package libnghttp2-14:amd64.
+#6 14.05 Preparing to unpack .../44-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+#6 14.05 Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#6 14.08 Selecting previously unselected package libnghttp3-9:amd64.
+#6 14.09 Preparing to unpack .../45-libnghttp3-9_1.8.0-1_amd64.deb ...
+#6 14.09 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#6 14.11 Selecting previously unselected package libpsl5t64:amd64.
+#6 14.12 Preparing to unpack .../46-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#6 14.12 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#6 14.15 Selecting previously unselected package librtmp1:amd64.
+#6 14.15 Preparing to unpack .../47-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#6 14.15 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#6 14.18 Selecting previously unselected package libssh2-1t64:amd64.
+#6 14.18 Preparing to unpack .../48-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+#6 14.18 Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#6 14.21 Selecting previously unselected package libcurl4t64:amd64.
+#6 14.22 Preparing to unpack .../49-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+#6 14.22 Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#6 14.26 Selecting previously unselected package curl.
+#6 14.27 Preparing to unpack .../50-curl_8.14.1-2+deb13u7_amd64.deb ...
+#6 14.27 Unpacking curl (8.14.1-2+deb13u7) ...
+#6 14.31 Selecting previously unselected package libcc1-0:amd64.
+#6 14.31 Preparing to unpack .../51-libcc1-0_14.2.0-19_amd64.deb ...
+#6 14.31 Unpacking libcc1-0:amd64 (14.2.0-19) ...
+#6 14.33 Selecting previously unselected package gcc-14-x86-64-linux-gnu.
+#6 14.34 Preparing to unpack .../52-gcc-14-x86-64-linux-gnu_14.2.0-19_amd64.deb ...
+#6 14.34 Unpacking gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+#6 14.88 Selecting previously unselected package gcc-14.
+#6 14.88 Preparing to unpack .../53-gcc-14_14.2.0-19_amd64.deb ...
+#6 14.89 Unpacking gcc-14 (14.2.0-19) ...
+#6 14.92 Selecting previously unselected package gcc-x86-64-linux-gnu.
+#6 14.93 Preparing to unpack .../54-gcc-x86-64-linux-gnu_4%3a14.2.0-1_amd64.deb ...
+#6 14.93 Unpacking gcc-x86-64-linux-gnu (4:14.2.0-1) ...
+#6 14.94 Selecting previously unselected package gcc.
+#6 14.95 Preparing to unpack .../55-gcc_4%3a14.2.0-1_amd64.deb ...
+#6 14.95 Unpacking gcc (4:14.2.0-1) ...
+#6 14.97 Selecting previously unselected package libngtcp2-16:amd64.
+#6 14.97 Preparing to unpack .../56-libngtcp2-16_1.11.0-1+deb13u1_amd64.deb ...
+#6 14.97 Unpacking libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+#6 15.00 Selecting previously unselected package libngtcp2-crypto-gnutls8:amd64.
+#6 15.01 Preparing to unpack .../57-libngtcp2-crypto-gnutls8_1.11.0-1+deb13u1_amd64.deb ...
+#6 15.01 Unpacking libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+#6 15.03 Selecting previously unselected package libcurl3t64-gnutls:amd64.
+#6 15.04 Preparing to unpack .../58-libcurl3t64-gnutls_8.14.1-2+deb13u7_amd64.deb ...
+#6 15.04 Unpacking libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+#6 15.08 Selecting previously unselected package liberror-perl.
+#6 15.09 Preparing to unpack .../59-liberror-perl_0.17030-1_all.deb ...
+#6 15.09 Unpacking liberror-perl (0.17030-1) ...
+#6 15.11 Selecting previously unselected package git-man.
+#6 15.11 Preparing to unpack .../60-git-man_1%3a2.47.3-0+deb13u1_all.deb ...
+#6 15.11 Unpacking git-man (1:2.47.3-0+deb13u1) ...
+#6 15.19 Selecting previously unselected package git.
+#6 15.19 Preparing to unpack .../61-git_1%3a2.47.3-0+deb13u1_amd64.deb ...
+#6 15.20 Unpacking git (1:2.47.3-0+deb13u1) ...
+#6 15.52 Selecting previously unselected package java-common.
+#6 15.52 Preparing to unpack .../62-java-common_0.76_all.deb ...
+#6 15.52 Unpacking java-common (0.76) ...
+#6 15.54 Selecting previously unselected package libffi-dev:amd64.
+#6 15.54 Preparing to unpack .../63-libffi-dev_3.4.8-2_amd64.deb ...
+#6 15.55 Unpacking libffi-dev:amd64 (3.4.8-2) ...
+#6 15.57 Selecting previously unselected package libjpeg62-turbo:amd64.
+#6 15.57 Preparing to unpack .../64-libjpeg62-turbo_1%3a2.1.5-4_amd64.deb ...
+#6 15.57 Unpacking libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#6 15.61 Selecting previously unselected package liblcms2-2:amd64.
+#6 15.61 Preparing to unpack .../65-liblcms2-2_2.16-2+deb13u2_amd64.deb ...
+#6 15.61 Unpacking liblcms2-2:amd64 (2.16-2+deb13u2) ...
+#6 15.65 Selecting previously unselected package libncurses6:amd64.
+#6 15.65 Preparing to unpack .../66-libncurses6_6.5+20250216-2_amd64.deb ...
+#6 15.65 Unpacking libncurses6:amd64 (6.5+20250216-2) ...
+#6 15.68 Selecting previously unselected package libncurses-dev:amd64.
+#6 15.68 Preparing to unpack .../67-libncurses-dev_6.5+20250216-2_amd64.deb ...
+#6 15.69 Unpacking libncurses-dev:amd64 (6.5+20250216-2) ...
+#6 15.73 Selecting previously unselected package libnspr4:amd64.
+#6 15.74 Preparing to unpack .../68-libnspr4_2%3a4.36-1_amd64.deb ...
+#6 15.74 Unpacking libnspr4:amd64 (2:4.36-1) ...
+#6 15.77 Selecting previously unselected package libnss3:amd64.
+#6 15.77 Preparing to unpack .../69-libnss3_2%3a3.110-1+deb13u5_amd64.deb ...
+#6 15.77 Unpacking libnss3:amd64 (2:3.110-1+deb13u5) ...
+#6 15.87 Selecting previously unselected package libpcsclite1:amd64.
+#6 15.87 Preparing to unpack .../70-libpcsclite1_2.3.3-1_amd64.deb ...
+#6 15.88 Unpacking libpcsclite1:amd64 (2.3.3-1) ...
+#6 15.90 Selecting previously unselected package libpfm4:amd64.
+#6 15.90 Preparing to unpack .../71-libpfm4_4.13.0+git99-gc5587f9-1_amd64.deb ...
+#6 15.90 Unpacking libpfm4:amd64 (4.13.0+git99-gc5587f9-1) ...
+#6 15.96 Selecting previously unselected package libssl-dev:amd64.
+#6 15.96 Preparing to unpack .../72-libssl-dev_3.5.9-1~deb13u1_amd64.deb ...
+#6 15.96 Unpacking libssl-dev:amd64 (3.5.9-1~deb13u1) ...
+#6 16.12 Selecting previously unselected package libpq-dev.
+#6 16.12 Preparing to unpack .../73-libpq-dev_19.0-2.pgdg13+1_amd64.deb ...
+#6 16.13 Unpacking libpq-dev (19.0-2.pgdg13+1) ...
+#6 16.16 Selecting previously unselected package libxml2-dev:amd64.
+#6 16.16 Preparing to unpack .../74-libxml2-dev_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+#6 16.16 Unpacking libxml2-dev:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#6 16.23 Selecting previously unselected package libyaml-0-2:amd64.
+#6 16.23 Preparing to unpack .../75-libyaml-0-2_0.2.5-2_amd64.deb ...
+#6 16.23 Unpacking libyaml-0-2:amd64 (0.2.5-2) ...
+#6 16.25 Selecting previously unselected package libz3-dev:amd64.
+#6 16.26 Preparing to unpack .../76-libz3-dev_4.13.3-1_amd64.deb ...
+#6 16.26 Unpacking libz3-dev:amd64 (4.13.3-1) ...
+#6 16.29 Selecting previously unselected package llvm-19-runtime.
+#6 16.29 Preparing to unpack .../77-llvm-19-runtime_1%3a19.1.7-3+b1_amd64.deb ...
+#6 16.29 Unpacking llvm-19-runtime (1:19.1.7-3+b1) ...
+#6 16.34 Selecting previously unselected package llvm-19.
+#6 16.35 Preparing to unpack .../78-llvm-19_1%3a19.1.7-3+b1_amd64.deb ...
+#6 16.35 Unpacking llvm-19 (1:19.1.7-3+b1) ...
+#6 16.84 Selecting previously unselected package python3-pygments.
+#6 16.85 Preparing to unpack .../79-python3-pygments_2.18.0+dfsg-2+deb13u1_all.deb ...
+#6 16.85 Unpacking python3-pygments (2.18.0+dfsg-2+deb13u1) ...
+#6 16.92 Selecting previously unselected package python3-yaml.
+#6 16.92 Preparing to unpack .../80-python3-yaml_6.0.2-1+b2_amd64.deb ...
+#6 16.92 Unpacking python3-yaml (6.0.2-1+b2) ...
+#6 16.95 Selecting previously unselected package llvm-19-tools.
+#6 16.96 Preparing to unpack .../81-llvm-19-tools_1%3a19.1.7-3+b1_amd64.deb ...
+#6 16.96 Unpacking llvm-19-tools (1:19.1.7-3+b1) ...
+#6 17.05 Selecting previously unselected package llvm-19-dev.
+#6 17.06 Preparing to unpack .../82-llvm-19-dev_1%3a19.1.7-3+b1_amd64.deb ...
+#6 17.06 Unpacking llvm-19-dev (1:19.1.7-3+b1) ...
+#6 18.24 Selecting previously unselected package make.
+#6 18.24 Preparing to unpack .../83-make_4.4.1-2_amd64.deb ...
+#6 18.24 Unpacking make (4.4.1-2) ...
+#6 18.29 Selecting previously unselected package openjdk-21-jre-headless:amd64.
+#6 18.30 Preparing to unpack .../84-openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_amd64.deb ...
+#6 18.30 Unpacking openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#6 19.12 Selecting previously unselected package openjdk-21-jdk-headless:amd64.
+#6 19.12 Preparing to unpack .../85-openjdk-21-jdk-headless_21.0.13.1+2-1~deb13u1_amd64.deb ...
+#6 19.12 Unpacking openjdk-21-jdk-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#6 20.09 Selecting previously unselected package postgresql-server-dev-17.
+#6 20.10 Preparing to unpack .../86-postgresql-server-dev-17_17.12-1.pgdg13+1_amd64.deb ...
+#6 20.10 Unpacking postgresql-server-dev-17 (17.12-1.pgdg13+1) ...
+#6 20.22 Setting up media-types (13.0.0) ...
+#6 20.23 Setting up liblcms2-2:amd64 (2.16-2+deb13u2) ...
+#6 20.23 Setting up libz3-dev:amd64 (4.13.3-1) ...
+#6 20.23 Setting up libclang1-19 (1:19.1.7-3+b1) ...
+#6 20.23 Setting up java-common (0.76) ...
+#6 20.24 Setting up libclang-common-19-dev:amd64 (1:19.1.7-3+b1) ...
+#6 20.24 Setting up libyaml-0-2:amd64 (0.2.5-2) ...
+#6 20.24 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#6 20.25 Setting up binutils-common:amd64 (2.44-3) ...
+#6 20.25 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#6 20.25 Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#6 20.25 Setting up linux-libc-dev (6.12.118-1) ...
+#6 20.25 Setting up libctf-nobfd0:amd64 (2.44-3) ...
+#6 20.26 Setting up libgomp1:amd64 (14.2.0-19) ...
+#6 20.26 Setting up libffi-dev:amd64 (3.4.8-2) ...
+#6 20.26 Setting up libsframe1:amd64 (2.44-3) ...
+#6 20.26 Setting up libjansson4:amd64 (2.14-2+b3) ...
+#6 20.26 Setting up liberror-perl (0.17030-1) ...
+#6 20.26 Setting up ca-certificates (20250419+deb13u1) ...
+#6 20.34 debconf: unable to initialize frontend: Dialog
+#6 20.34 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 20.34 debconf: falling back to frontend: Readline
+#6 20.35 debconf: unable to initialize frontend: Readline
+#6 20.35 debconf: (This frontend requires a controlling tty.)
+#6 20.35 debconf: falling back to frontend: Teletype
+#6 20.36 debconf: unable to initialize frontend: Teletype
+#6 20.36 debconf: (This frontend requires a controlling tty.)
+#6 20.36 debconf: falling back to frontend: Noninteractive
+#6 21.18 Updating certificates in /etc/ssl/certs...
+#6 22.31 148 added, 0 removed; done.
+#6 22.33 Setting up libxml2-dev:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#6 22.33 Setting up libpfm4:amd64 (4.13.0+git99-gc5587f9-1) ...
+#6 22.34 Setting up rpcsvc-proto (1.4.3-1) ...
+#6 22.34 Setting up libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#6 22.34 Setting up make (4.4.1-2) ...
+#6 22.34 Setting up libmpfr6:amd64 (4.2.2-1) ...
+#6 22.34 Setting up libnspr4:amd64 (2:4.36-1) ...
+#6 22.35 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#6 22.35 Setting up libncurses6:amd64 (6.5+20250216-2) ...
+#6 22.35 Setting up libquadmath0:amd64 (14.2.0-19) ...
+#6 22.35 Setting up libssl-dev:amd64 (3.5.9-1~deb13u1) ...
+#6 22.35 Setting up libmpc3:amd64 (1.3.1-1+b3) ...
+#6 22.35 Setting up libatomic1:amd64 (14.2.0-19) ...
+#6 22.36 Setting up libpcsclite1:amd64 (2.3.3-1) ...
+#6 22.36 Setting up libgc1:amd64 (1:8.2.8-1) ...
+#6 22.36 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#6 22.36 Setting up libubsan1:amd64 (14.2.0-19) ...
+#6 22.36 Setting up libhwasan0:amd64 (14.2.0-19) ...
+#6 22.37 Setting up libcrypt-dev:amd64 (1:4.4.38-1) ...
+#6 22.38 Setting up libasan8:amd64 (14.2.0-19) ...
+#6 22.38 Setting up git-man (1:2.47.3-0+deb13u1) ...
+#6 22.38 Setting up libngtcp2-16:amd64 (1.11.0-1+deb13u1) ...
+#6 22.38 Setting up llvm-19-linker-tools (1:19.1.7-3+b1) ...
+#6 22.38 Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#6 22.39 Setting up libtsan2:amd64 (14.2.0-19) ...
+#6 22.39 Setting up ca-certificates-java (20240118) ...
+#6 22.40 No JRE found. Skipping Java certificates setup.
+#6 22.40 Setting up libbinutils:amd64 (2.44-3) ...
+#6 22.41 Setting up libisl23:amd64 (0.27-1) ...
+#6 22.41 Setting up llvm-19-runtime (1:19.1.7-3+b1) ...
+#6 22.41 Setting up libc-dev-bin (2.41-12+deb13u5) ...
+#6 22.41 Setting up libpython3.13-stdlib:amd64 (3.13.5-2+deb13u5) ...
+#6 22.42 Setting up libcc1-0:amd64 (14.2.0-19) ...
+#6 22.42 Setting up liblsan0:amd64 (14.2.0-19) ...
+#6 22.42 Setting up libngtcp2-crypto-gnutls8:amd64 (1.11.0-1+deb13u1) ...
+#6 22.42 Setting up libitm1:amd64 (14.2.0-19) ...
+#6 22.42 Setting up libpython3-stdlib:amd64 (3.13.5-1) ...
+#6 22.43 Setting up libclang-cpp19 (1:19.1.7-3+b1) ...
+#6 22.43 Setting up libctf0:amd64 (2.44-3) ...
+#6 22.43 Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#6 22.43 Setting up python3.13 (3.13.5-2+deb13u5) ...
+#6 23.25 Setting up libcurl3t64-gnutls:amd64 (8.14.1-2+deb13u7) ...
+#6 23.25 Setting up libpq-dev (19.0-2.pgdg13+1) ...
+#6 23.26 Setting up libobjc4:amd64 (14.2.0-19) ...
+#6 23.26 Setting up python3 (3.13.5-1) ...
+#6 23.27 running python rtupdate hooks for python3.13...
+#6 23.27 running python post-rtupdate hooks for python3.13...
+#6 23.38 Setting up libnss3:amd64 (2:3.110-1+deb13u5) ...
+#6 23.38 Setting up python3-pygments (2.18.0+dfsg-2+deb13u1) ...
+#6 24.05 Setting up libgprofng0:amd64 (2.44-3) ...
+#6 24.05 Setting up cpp-14-x86-64-linux-gnu (14.2.0-19) ...
+#6 24.05 Setting up git (1:2.47.3-0+deb13u1) ...
+#6 24.06 Setting up cpp-14 (14.2.0-19) ...
+#6 24.06 Setting up libc6-dev:amd64 (2.41-12+deb13u5) ...
+#6 24.07 Setting up llvm-19 (1:19.1.7-3+b1) ...
+#6 24.07 Setting up curl (8.14.1-2+deb13u7) ...
+#6 24.07 Setting up libgcc-14-dev:amd64 (14.2.0-19) ...
+#6 24.07 Setting up libstdc++-14-dev:amd64 (14.2.0-19) ...
+#6 24.08 Setting up binutils-x86-64-linux-gnu (2.44-3) ...
+#6 24.08 Setting up cpp-x86-64-linux-gnu (4:14.2.0-1) ...
+#6 24.08 Setting up libncurses-dev:amd64 (6.5+20250216-2) ...
+#6 24.08 Setting up openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#6 24.12 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+#6 24.12 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
+#6 24.12 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+#6 24.13 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+#6 24.14 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+#6 24.14 Setting up python3-yaml (6.0.2-1+b2) ...
+#6 24.30 Setting up binutils (2.44-3) ...
+#6 24.31 Setting up libobjc-14-dev:amd64 (14.2.0-19) ...
+#6 24.31 Setting up clang-19 (1:19.1.7-3+b1) ...
+#6 24.31 Setting up cpp (4:14.2.0-1) ...
+#6 24.32 Setting up gcc-14-x86-64-linux-gnu (14.2.0-19) ...
+#6 24.32 Setting up llvm-19-tools (1:19.1.7-3+b1) ...
+#6 24.33 Setting up gcc-x86-64-linux-gnu (4:14.2.0-1) ...
+#6 24.33 Setting up gcc-14 (14.2.0-19) ...
+#6 24.33 Setting up llvm-19-dev (1:19.1.7-3+b1) ...
+#6 24.33 Setting up gcc (4:14.2.0-1) ...
+#6 24.35 Setting up postgresql-server-dev-17 (17.12-1.pgdg13+1) ...
+#6 24.35 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#6 24.37 Processing triggers for systemd (257.13-1~deb13u1) ...
+#6 24.37 Processing triggers for postgresql-common (297.pgdg13+1) ...
+#6 24.44 debconf: unable to initialize frontend: Dialog
+#6 24.44 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#6 24.44 debconf: falling back to frontend: Readline
+#6 24.45 debconf: unable to initialize frontend: Readline
+#6 24.45 debconf: (This frontend requires a controlling tty.)
+#6 24.45 debconf: falling back to frontend: Teletype
+#6 24.46 debconf: unable to initialize frontend: Teletype
+#6 24.46 debconf: (This frontend requires a controlling tty.)
+#6 24.46 debconf: falling back to frontend: Noninteractive
+#6 24.51 Building PostgreSQL dictionaries from installed myspell/hunspell packages...
+#6 24.51 Removing obsolete dictionary files:
+#6 24.53 Processing triggers for ca-certificates-java (20240118) ...
+#6 24.92 Adding debian:ACCVRAIZ1.pem
+#6 24.92 Adding debian:AC_RAIZ_FNMT-RCM.pem
+#6 24.94 Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+#6 24.94 Adding debian:Actalis_Authentication_Root_CA.pem
+#6 24.94 Adding debian:AffirmTrust_Commercial.pem
+#6 24.94 Adding debian:AffirmTrust_Networking.pem
+#6 24.94 Adding debian:AffirmTrust_Premium_ECC.pem
+#6 24.95 Adding debian:AffirmTrust_Premium.pem
+#6 24.95 Adding debian:Amazon_Root_CA_1.pem
+#6 24.95 Adding debian:Amazon_Root_CA_2.pem
+#6 24.95 Adding debian:Amazon_Root_CA_3.pem
+#6 24.95 Adding debian:Amazon_Root_CA_4.pem
+#6 24.96 Adding debian:ANF_Secure_Server_Root_CA.pem
+#6 24.96 Adding debian:Atos_TrustedRoot_2011.pem
+#6 24.96 Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+#6 24.96 Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+#6 24.97 Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+#6 24.97 Adding debian:Baltimore_CyberTrust_Root.pem
+#6 24.97 Adding debian:BJCA_Global_Root_CA1.pem
+#6 24.97 Adding debian:BJCA_Global_Root_CA2.pem
+#6 24.98 Adding debian:Buypass_Class_2_Root_CA.pem
+#6 24.98 Adding debian:Buypass_Class_3_Root_CA.pem
+#6 24.98 Adding debian:CA_Disig_Root_R2.pem
+#6 24.98 Adding debian:Certainly_Root_E1.pem
+#6 24.99 Adding debian:Certainly_Root_R1.pem
+#6 24.99 Adding debian:Certigna.pem
+#6 24.99 Adding debian:Certigna_Root_CA.pem
+#6 24.99 Adding debian:certSIGN_Root_CA_G2.pem
+#6 25.00 Adding debian:certSIGN_ROOT_CA.pem
+#6 25.00 Adding debian:Certum_EC-384_CA.pem
+#6 25.00 Adding debian:Certum_Trusted_Network_CA_2.pem
+#6 25.00 Adding debian:Certum_Trusted_Network_CA.pem
+#6 25.00 Adding debian:Certum_Trusted_Root_CA.pem
+#6 25.01 Adding debian:CFCA_EV_ROOT.pem
+#6 25.01 Adding debian:CommScope_Public_Trust_ECC_Root-01.pem
+#6 25.01 Adding debian:CommScope_Public_Trust_ECC_Root-02.pem
+#6 25.01 Adding debian:CommScope_Public_Trust_RSA_Root-01.pem
+#6 25.02 Adding debian:CommScope_Public_Trust_RSA_Root-02.pem
+#6 25.02 Adding debian:COMODO_Certification_Authority.pem
+#6 25.02 Adding debian:COMODO_ECC_Certification_Authority.pem
+#6 25.02 Adding debian:COMODO_RSA_Certification_Authority.pem
+#6 25.02 Adding debian:DigiCert_Assured_ID_Root_CA.pem
+#6 25.03 Adding debian:DigiCert_Assured_ID_Root_G2.pem
+#6 25.03 Adding debian:DigiCert_Assured_ID_Root_G3.pem
+#6 25.03 Adding debian:DigiCert_Global_Root_CA.pem
+#6 25.03 Adding debian:DigiCert_Global_Root_G2.pem
+#6 25.03 Adding debian:DigiCert_Global_Root_G3.pem
+#6 25.04 Adding debian:DigiCert_High_Assurance_EV_Root_CA.pem
+#6 25.04 Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+#6 25.04 Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+#6 25.04 Adding debian:DigiCert_Trusted_Root_G4.pem
+#6 25.04 Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+#6 25.05 Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+#6 25.05 Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+#6 25.05 Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+#6 25.05 Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+#6 25.05 Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+#6 25.06 Adding debian:emSign_ECC_Root_CA_-_C3.pem
+#6 25.06 Adding debian:emSign_Root_CA_-_C1.pem
+#6 25.06 Adding debian:emSign_Root_CA_-_G1.pem
+#6 25.06 Adding debian:Entrust.net_Premium_2048_Secure_Server_CA.pem
+#6 25.06 Adding debian:Entrust_Root_Certification_Authority_-_EC1.pem
+#6 25.07 Adding debian:Entrust_Root_Certification_Authority_-_G2.pem
+#6 25.07 Adding debian:Entrust_Root_Certification_Authority.pem
+#6 25.07 Adding debian:ePKI_Root_Certification_Authority.pem
+#6 25.07 Adding debian:e-Szigno_Root_CA_2017.pem
+#6 25.07 Adding debian:FIRMAPROFESIONAL_CA_ROOT-A_WEB.pem
+#6 25.08 Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+#6 25.08 Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+#6 25.08 Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+#6 25.08 Adding debian:GlobalSign_Root_CA.pem
+#6 25.08 Adding debian:GlobalSign_Root_CA_-_R3.pem
+#6 25.09 Adding debian:GlobalSign_Root_CA_-_R6.pem
+#6 25.09 Adding debian:GlobalSign_Root_E46.pem
+#6 25.09 Adding debian:GlobalSign_Root_R46.pem
+#6 25.09 Adding debian:GLOBALTRUST_2020.pem
+#6 25.09 Adding debian:Go_Daddy_Class_2_CA.pem
+#6 25.10 Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+#6 25.10 Adding debian:GTS_Root_R1.pem
+#6 25.10 Adding debian:GTS_Root_R2.pem
+#6 25.10 Adding debian:GTS_Root_R3.pem
+#6 25.10 Adding debian:GTS_Root_R4.pem
+#6 25.10 Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+#6 25.11 Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+#6 25.11 Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+#6 25.11 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+#6 25.11 Adding debian:HiPKI_Root_CA_-_G1.pem
+#6 25.12 Adding debian:Hongkong_Post_Root_CA_3.pem
+#6 25.12 Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+#6 25.12 Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+#6 25.12 Adding debian:ISRG_Root_X1.pem
+#6 25.13 Adding debian:ISRG_Root_X2.pem
+#6 25.13 Adding debian:Izenpe.com.pem
+#6 25.13 Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+#6 25.13 Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+#6 25.14 Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+#6 25.14 Adding debian:NAVER_Global_Root_Certification_Authority.pem
+#6 25.14 Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+#6 25.14 Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+#6 25.14 Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+#6 25.15 Adding debian:QuoVadis_Root_CA_1_G3.pem
+#6 25.15 Adding debian:QuoVadis_Root_CA_2_G3.pem
+#6 25.15 Adding debian:QuoVadis_Root_CA_2.pem
+#6 25.15 Adding debian:QuoVadis_Root_CA_3_G3.pem
+#6 25.16 Adding debian:QuoVadis_Root_CA_3.pem
+#6 25.16 Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+#6 25.16 Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+#6 25.16 Adding debian:Secure_Global_CA.pem
+#6 25.17 Adding debian:SecureSign_Root_CA12.pem
+#6 25.17 Adding debian:SecureSign_Root_CA14.pem
+#6 25.17 Adding debian:SecureSign_Root_CA15.pem
+#6 25.17 Adding debian:SecureTrust_CA.pem
+#6 25.17 Adding debian:Security_Communication_ECC_RootCA1.pem
+#6 25.17 Adding debian:Security_Communication_RootCA2.pem
+#6 25.18 Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+#6 25.18 Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+#6 25.18 Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+#6 25.18 Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+#6 25.18 Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+#6 25.19 Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+#6 25.19 Adding debian:Starfield_Class_2_CA.pem
+#6 25.19 Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+#6 25.19 Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+#6 25.19 Adding debian:SwissSign_Gold_CA_-_G2.pem
+#6 25.20 Adding debian:SZAFIR_ROOT_CA2.pem
+#6 25.20 Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+#6 25.20 Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+#6 25.20 Adding debian:Telia_Root_CA_v2.pem
+#6 25.21 Adding debian:TeliaSonera_Root_CA_v1.pem
+#6 25.21 Adding debian:TrustAsia_Global_Root_CA_G3.pem
+#6 25.21 Adding debian:TrustAsia_Global_Root_CA_G4.pem
+#6 25.21 Adding debian:Trustwave_Global_Certification_Authority.pem
+#6 25.21 Adding debian:Trustwave_Global_ECC_P256_Certification_Authority.pem
+#6 25.22 Adding debian:Trustwave_Global_ECC_P384_Certification_Authority.pem
+#6 25.22 Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+#6 25.22 Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+#6 25.22 Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+#6 25.22 Adding debian:TunTrust_Root_CA.pem
+#6 25.23 Adding debian:TWCA_CYBER_Root_CA.pem
+#6 25.23 Adding debian:TWCA_Global_Root_CA.pem
+#6 25.23 Adding debian:TWCA_Root_Certification_Authority.pem
+#6 25.23 Adding debian:UCA_Extended_Validation_Root.pem
+#6 25.23 Adding debian:UCA_Global_G2_Root.pem
+#6 25.24 Adding debian:USERTrust_ECC_Certification_Authority.pem
+#6 25.24 Adding debian:USERTrust_RSA_Certification_Authority.pem
+#6 25.24 Adding debian:vTrus_ECC_Root_CA.pem
+#6 25.24 Adding debian:vTrus_Root_CA.pem
+#6 25.24 Adding debian:XRamp_Global_CA_Root.pem
+#6 25.28 done.
+#6 25.28 Setting up openjdk-21-jdk-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#6 25.29 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jar to provide /usr/bin/jar (jar) in auto mode
+#6 25.30 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jarsigner to provide /usr/bin/jarsigner (jarsigner) in auto mode
+#6 25.30 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/javac to provide /usr/bin/javac (javac) in auto mode
+#6 25.31 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/javadoc to provide /usr/bin/javadoc (javadoc) in auto mode
+#6 25.31 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/javap to provide /usr/bin/javap (javap) in auto mode
+#6 25.32 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jcmd to provide /usr/bin/jcmd (jcmd) in auto mode
+#6 25.32 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jdb to provide /usr/bin/jdb (jdb) in auto mode
+#6 25.33 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jdeprscan to provide /usr/bin/jdeprscan (jdeprscan) in auto mode
+#6 25.33 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jdeps to provide /usr/bin/jdeps (jdeps) in auto mode
+#6 25.34 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jfr to provide /usr/bin/jfr (jfr) in auto mode
+#6 25.34 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jimage to provide /usr/bin/jimage (jimage) in auto mode
+#6 25.35 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jinfo to provide /usr/bin/jinfo (jinfo) in auto mode
+#6 25.35 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jlink to provide /usr/bin/jlink (jlink) in auto mode
+#6 25.36 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jmap to provide /usr/bin/jmap (jmap) in auto mode
+#6 25.37 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jmod to provide /usr/bin/jmod (jmod) in auto mode
+#6 25.37 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jps to provide /usr/bin/jps (jps) in auto mode
+#6 25.38 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jrunscript to provide /usr/bin/jrunscript (jrunscript) in auto mode
+#6 25.38 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jshell to provide /usr/bin/jshell (jshell) in auto mode
+#6 25.39 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jstack to provide /usr/bin/jstack (jstack) in auto mode
+#6 25.39 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jstat to provide /usr/bin/jstat (jstat) in auto mode
+#6 25.40 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jstatd to provide /usr/bin/jstatd (jstatd) in auto mode
+#6 25.40 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jwebserver to provide /usr/bin/jwebserver (jwebserver) in auto mode
+#6 25.41 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/serialver to provide /usr/bin/serialver (serialver) in auto mode
+#6 25.42 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jhsdb to provide /usr/bin/jhsdb (jhsdb) in auto mode
+#6 25.42 Processing triggers for ca-certificates (20250419+deb13u1) ...
+#6 25.42 Updating certificates in /etc/ssl/certs...
+#6 26.32 0 added, 0 removed; done.
+#6 26.32 Running hooks in /etc/ca-certificates/update.d...
+#6 26.33 done.
+#6 26.33 Processing triggers for ca-certificates-java (20240118) ...
+#6 26.39 done.
+#6 26.71 Cloning into '/jdbc_fdw'...
+#6 27.91 Note: switching to '02f245b99fe9d574ac4e74c3ebd5039f551bf9fd'.
+#6 27.91 
+#6 27.91 You are in 'detached HEAD' state. You can look around, make experimental
+#6 27.91 changes and commit them, and you can discard any commits you make in this
+#6 27.91 state without impacting any branches by switching back to a branch.
+#6 27.91 
+#6 27.91 If you want to create a new branch to retain commits you create, you may
+#6 27.91 do so (now or later) by using -c with the switch command. Example:
+#6 27.91 
+#6 27.91   git switch -c <new-branch-name>
+#6 27.91 
+#6 27.91 Or undo this operation with:
+#6 27.91 
+#6 27.91   git switch -
+#6 27.91 
+#6 27.91 Turn off this advice by setting config variable advice.detachedHead to false
+#6 27.91 
+#6 27.91 HEAD is now at 02f245b Release 0.5.0 (#47)
+#6 DONE 31.5s
+
+#7 [bench-target 3/4] COPY fetch-size.patch /tmp/fetch-size.patch
+#7 DONE 0.0s
+
+#8 [bench-target 4/4] RUN cd /jdbc_fdw && git apply /tmp/fetch-size.patch && make clean USE_PGXS=1 && make install USE_PGXS=1
+#8 0.296 rm -f jdbc_fdw.so   libjdbc_fdw.a  libjdbc_fdw.pc
+#8 0.298 rm -f JDBCUtils.class JDBCDriverLoader.class JDBCConnection.class resultSetInfo.class
+#8 0.299 rm -f jdbc_fdw.o option.o deparse.o connection.o jq.o jdbc_fdw.bc option.bc deparse.bc connection.bc jq.bc
+#8 0.301 rm -rf results/ regression.diffs regression.out tmp_check/ tmp_check_iso/ log/ output_iso/
+#8 0.372 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2   -c -o jdbc_fdw.o jdbc_fdw.c
+#8 1.016 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2   -c -o option.o option.c
+#8 1.197 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2   -c -o deparse.o deparse.c
+#8 1.733 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2   -c -o connection.o connection.c
+#8 1.940 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2   -c -o jq.o jq.c
+#8 2.584 gcc -Wall -Wmissing-prototypes -Wpointer-arith -Wdeclaration-after-statement -Werror=vla -Wendif-labels -Wmissing-format-attribute -Wimplicit-fallthrough=3 -Wcast-function-type -Wshadow=compatible-local -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-format-truncation -Wno-stringop-truncation -g -g -O2 -Werror=implicit-function-declaration -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fno-omit-frame-pointer -fPIC -fvisibility=hidden -shared -o jdbc_fdw.so jdbc_fdw.o option.o deparse.o connection.o jq.o -L/usr/lib/x86_64-linux-gnu  -Wl,-z,relro -Wl,-z,now  -Wl,--as-needed -fvisibility=hidden -L/usr/lib/x86_64-linux-gnu -lpq -L/usr/lib64/ -ljvm 
+#8 2.629 javac JDBCUtils.java
+#8 3.429 Note: Some input files use or override a deprecated API.
+#8 3.429 Note: Recompile with -Xlint:deprecation for details.
+#8 3.441 javac JDBCDriverLoader.java
+#8 3.934 Note: JDBCDriverLoader.java uses or overrides a deprecated API.
+#8 3.934 Note: Recompile with -Xlint:deprecation for details.
+#8 3.954 javac JDBCConnection.java
+#8 4.627 Note: JDBCConnection.java uses or overrides a deprecated API.
+#8 4.627 Note: Recompile with -Xlint:deprecation for details.
+#8 4.650 javac resultSetInfo.java
+#8 5.175 /usr/bin/clang-19 -Wno-ignored-attributes -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-unused-command-line-argument -Wno-compound-token-split-by-macro -Wno-format-truncation -O2  -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2  -flto=thin -emit-llvm -c -o jdbc_fdw.bc jdbc_fdw.c
+#8 5.517 /usr/bin/clang-19 -Wno-ignored-attributes -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-unused-command-line-argument -Wno-compound-token-split-by-macro -Wno-format-truncation -O2  -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2  -flto=thin -emit-llvm -c -o option.bc option.c
+#8 5.711 /usr/bin/clang-19 -Wno-ignored-attributes -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-unused-command-line-argument -Wno-compound-token-split-by-macro -Wno-format-truncation -O2  -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2  -flto=thin -emit-llvm -c -o deparse.bc deparse.c
+#8 6.027 /usr/bin/clang-19 -Wno-ignored-attributes -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-unused-command-line-argument -Wno-compound-token-split-by-macro -Wno-format-truncation -O2  -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2  -flto=thin -emit-llvm -c -o connection.bc connection.c
+#8 6.224 /usr/bin/clang-19 -Wno-ignored-attributes -fno-strict-aliasing -fwrapv -fexcess-precision=standard -Wno-unused-command-line-argument -Wno-compound-token-split-by-macro -Wno-format-truncation -O2  -D'SHARE_EXT_DIR=/usr/share/postgresql/17/extension' -I/usr/include/postgresql -I. -I./ -I/usr/include/postgresql/17/server -I/usr/include/postgresql/internal -Wdate-time -D_FORTIFY_SOURCE=2 -D_GNU_SOURCE  -I/usr/include/libxml2  -flto=thin -emit-llvm -c -o jq.bc jq.c
+#8 6.530 /bin/mkdir -p '/usr/lib/postgresql/17/lib'
+#8 6.531 /bin/mkdir -p '/usr/share/postgresql/17/extension'
+#8 6.533 /bin/mkdir -p '/usr/share/postgresql/17/extension'
+#8 6.535 /usr/bin/install -c -m 755  jdbc_fdw.so '/usr/lib/postgresql/17/lib/jdbc_fdw.so'
+#8 6.538 /usr/bin/install -c -m 644 .//jdbc_fdw.control '/usr/share/postgresql/17/extension/'
+#8 6.540 /usr/bin/install -c -m 644 .//jdbc_fdw--1.0.sql .//jdbc_fdw--1.0--1.1.sql .//jdbc_fdw--1.2.sql JDBCUtils.class JDBCDriverLoader.class JDBCConnection.class resultSetInfo.class '/usr/share/postgresql/17/extension/'
+#8 6.542 /bin/mkdir -p '/usr/lib/postgresql/17/lib/bitcode/jdbc_fdw'
+#8 6.544 /bin/mkdir -p '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/
+#8 6.545 /usr/bin/install -c -m 644 jdbc_fdw.bc '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/./
+#8 6.547 /usr/bin/install -c -m 644 option.bc '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/./
+#8 6.548 /usr/bin/install -c -m 644 deparse.bc '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/./
+#8 6.550 /usr/bin/install -c -m 644 connection.bc '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/./
+#8 6.552 /usr/bin/install -c -m 644 jq.bc '/usr/lib/postgresql/17/lib/bitcode'/jdbc_fdw/./
+#8 6.554 cd '/usr/lib/postgresql/17/lib/bitcode' && /usr/lib/llvm-19/bin/llvm-lto -thinlto -thinlto-action=thinlink -o jdbc_fdw.index.bc jdbc_fdw/jdbc_fdw.bc jdbc_fdw/option.bc jdbc_fdw/deparse.bc jdbc_fdw/connection.bc jdbc_fdw/jq.bc
+#8 DONE 6.6s
+
+#9 [bench-target] exporting to image
+#9 exporting layers
+#9 exporting layers 8.0s done
+#9 writing image sha256:bb7426ad047fd4de04041f2a1ea15c2d0893a6478b9110526a4e73cd09377ebf done
+#9 naming to docker.io/library/xdbc-bench-target:local done
+#9 DONE 8.0s
+
+#10 [bench-target] resolving provenance for metadata file
+#10 DONE 0.0s
+ bench-target  Built
+ Network xdbcbench_default  Creating
+ Network xdbcbench_default  Created
+ Volume "xdbcbench_bench_target"  Creating
+ Volume "xdbcbench_bench_target"  Created
+ Volume "xdbcbench_bench_exports"  Creating
+ Volume "xdbcbench_bench_exports"  Created
+ Volume "xdbcbench_bench_source"  Creating
+ Volume "xdbcbench_bench_source"  Created
+ Container xdbcbench-bench-source-1  Creating
+ Container xdbcbench-bench-target-1  Creating
+ Container xdbcbench-bench-source-1  Created
+ Container xdbcbench-bench-target-1  Created
+ Container xdbcbench-bench-source-1  Starting
+ Container xdbcbench-bench-target-1  Starting
+ Container xdbcbench-bench-target-1  Started
+ Container xdbcbench-bench-source-1  Started
+#0 building with "default" instance using docker driver
+
+#1 [bench internal] load build definition from Dockerfile
+#1 transferring dockerfile: 531B done
+#1 DONE 0.0s
+
+#2 [bench internal] load metadata for docker.io/library/golang:1.26
+#2 ...
+
+#3 [bench internal] load metadata for docker.io/library/debian:bookworm-slim
+#3 DONE 0.7s
+
+#2 [bench internal] load metadata for docker.io/library/golang:1.26
+#2 DONE 0.8s
+
+#4 [bench internal] load .dockerignore
+#4 transferring context: 288B done
+#4 DONE 0.0s
+
+#5 [bench internal] load build context
+#5 transferring context: 728.60kB 0.0s done
+#5 DONE 0.0s
+
+#6 [bench stage-1 1/5] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#6 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e done
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.1s
+#6 sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 5.65kB / 5.65kB done
+#6 sha256:311f7a192fd9a92b165a86b32fa3aae9005b11849bfb1db2d4fd784559ee464f 1.02kB / 1.02kB done
+#6 sha256:b1cc73e64d14d8ef890b767427fe0cc67eb4b78ee513cc7166e739f25e2de095 453B / 453B done
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 7.34MB / 28.25MB 0.3s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.5s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.6s done
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.6s done
+#6 DONE 2.3s
+
+#7 [bench build 1/6] FROM docker.io/library/golang:1.26@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62
+#7 resolve docker.io/library/golang:1.26@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62 done
+#7 sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 49.41MB / 49.41MB 0.8s done
+#7 sha256:e38b9d87c900de416a12351135e18daa9e477a79faa60fcb108f9b8279b85f8c 2.32kB / 2.32kB done
+#7 sha256:ff4c919f3ee4aa8f1711320d9a3a0fcd3e4966811c74b7d7b041073bc173da05 3.04kB / 3.04kB done
+#7 sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62 9.70kB / 9.70kB done
+#7 sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 25.65MB / 25.65MB 0.6s done
+#7 sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 67.82MB / 67.82MB 1.5s done
+#7 sha256:4d8ccf201ba4f73770f8b1dacd14191137f21d601fac57a03924b8c44ad7dfbd 102.53MB / 102.53MB 2.0s done
+#7 extracting sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 1.4s
+#7 sha256:6dbc954da649613d4c282586205a0e44ab2d9d17be5dfde8d18d13f7461fad21 67.42MB / 67.42MB 2.0s done
+#7 sha256:b9f742273198ff5cddb10f21731591278d38643a057fd8b8b9bc891029974f76 126B / 126B 1.5s done
+#7 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 2.0s done
+#7 ...
+
+#8 [bench stage-1 2/5] WORKDIR /app
+#8 DONE 0.6s
+
+#7 [bench build 1/6] FROM docker.io/library/golang:1.26@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62
+#7 extracting sha256:133e21d3e00f3d2179ee10bc16a86f143abd8d09d42089b8b8542a3f01c80448 2.4s done
+#7 extracting sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 0.1s
+#7 extracting sha256:f0be6780dc18eb58a60fabb4c8bedb0c3ea852f4f3c7d199d0dd2ca073068d3c 0.9s done
+#7 extracting sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04
+#7 extracting sha256:c2acb1a7e2440113768de2c5a81ca8c6c89281a433d4e9f05eecc3082aac2c04 3.4s done
+#7 extracting sha256:4d8ccf201ba4f73770f8b1dacd14191137f21d601fac57a03924b8c44ad7dfbd
+#7 extracting sha256:4d8ccf201ba4f73770f8b1dacd14191137f21d601fac57a03924b8c44ad7dfbd 3.8s done
+#7 extracting sha256:6dbc954da649613d4c282586205a0e44ab2d9d17be5dfde8d18d13f7461fad21 0.1s
+#7 extracting sha256:6dbc954da649613d4c282586205a0e44ab2d9d17be5dfde8d18d13f7461fad21 5.2s
+#7 extracting sha256:6dbc954da649613d4c282586205a0e44ab2d9d17be5dfde8d18d13f7461fad21 5.7s done
+#7 extracting sha256:b9f742273198ff5cddb10f21731591278d38643a057fd8b8b9bc891029974f76
+#7 extracting sha256:b9f742273198ff5cddb10f21731591278d38643a057fd8b8b9bc891029974f76 done
+#7 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 done
+#7 DONE 17.7s
+
+#9 [bench build 2/6] WORKDIR /src
+#9 DONE 2.4s
+
+#10 [bench build 3/6] COPY go.mod go.sum ./
+#10 DONE 0.0s
+
+#11 [bench build 4/6] RUN go mod download
+#11 DONE 3.0s
+
+#12 [bench build 5/6] COPY . .
+#12 DONE 0.0s
+
+#13 [bench build 6/6] RUN CGO_ENABLED=0 go build -o /out/server ./cmd/server &&     CGO_ENABLED=0 go build -o /out/client ./cmd/client &&     CGO_ENABLED=0 go build -o /out/harness ./cmd/harness
+#13 DONE 12.6s
+
+#14 [bench stage-1 3/5] COPY --from=build /out/ /usr/local/bin/
+#14 DONE 0.2s
+
+#15 [bench stage-1 4/5] COPY testdata/ testdata/
+#15 DONE 0.0s
+
+#16 [bench stage-1 5/5] COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+#16 DONE 0.0s
+
+#17 [bench] exporting to image
+#17 exporting layers
+#17 exporting layers 0.2s done
+#17 writing image sha256:f10320f87d8a9b282c1cd203f82806e16797c9d544e0900aeef20a68331e7d52 done
+#17 naming to docker.io/library/xdbc-replication:local done
+#17 DONE 0.2s
+
+#18 [bench] resolving provenance for metadata file
+#18 DONE 0.0s
+Fig. 9b benchmark, run 20261203T225109Z
+  datasets: lineitem
+  systems:  ours,native,jdbc
+  rounds:   1, sinks: csv
+  ours:     transfer_multi
+
+== lineitem: downloading from the authors' TU Berlin share (first run only)
+
+== lineitem: loading source table
+loaded lineitem: 59986052 rows
+== lineitem: starting our server and clients
+== lineitem: timing
+bench lineitem: 59986052 source rows, 1 rounds, systems=ours,native,jdbc sinks=csv
+  round 1  native PG -> CSV   420.20 s  59986052 rows  ok
+  round 1  jdbc   PG -> CSV   928.12 s  59986052 rows  ok
+  round 1  ours   PG -> CSV   129.72 s  59986052 rows  ok
+
+Median seconds, run 20261203T225109Z (CloudLab xl170 hp012 (Xeon E5-2640 v4, 20 threads, 62 GB) 20 CPUs, 63 GB visible to Docker)
+
+| dataset | Ours PG→CSV | Native PG→CSV | JDBC PG→CSV |
+|---|---|---|---|
+| lineitem | 129.7 | 420.2 | 928.1 |
+
+Raw results: bench-results/20261203T225109Z.jsonl

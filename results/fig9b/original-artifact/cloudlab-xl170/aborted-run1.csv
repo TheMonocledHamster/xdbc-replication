@@ -1,0 +1,11 @@
+fdw,dataset,run,execution_time,round
+native_fdw,lineitem_sf10,1,496.214,1
+xdbc,lineitem_sf10,1,114.344,1
+native_fdw,ss13husallm,1,65.2848,1
+xdbc,ss13husallm,1,21.6354,1
+native_fdw,inputeventsm,1,92.5443,1
+xdbc,inputeventsm,1,29.2338,1
+native_fdw,iotm,1,176.22,1
+xdbc,iotm,1,47.5618,1
+jdbc,ss13husallm,1,232.655,1
+jdbc,inputeventsm,1,211.782,1

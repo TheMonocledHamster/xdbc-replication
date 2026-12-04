@@ -1,0 +1,1 @@
+{"run_id":"20261120T210801Z","machine":"r8-icu","cpus":20,"mem_gb":62.7,"dataset":"icu","system":"ours","sink":"csv","round":1,"seconds":19.588,"rows":8978893,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:09:10Z"}

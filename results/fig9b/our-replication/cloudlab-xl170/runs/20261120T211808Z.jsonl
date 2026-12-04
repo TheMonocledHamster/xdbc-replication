@@ -1,0 +1,3 @@
+{"run_id":"20261120T211808Z","machine":"r8m-acs","cpus":20,"mem_gb":62.7,"dataset":"acs","system":"ours","sink":"csv","round":1,"seconds":11.074,"rows":1476313,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:18:46Z"}
+{"run_id":"20261120T211808Z","machine":"r8m-acs","cpus":20,"mem_gb":62.7,"dataset":"acs","system":"ours","sink":"csv","round":2,"seconds":14.436,"rows":1476313,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:19:01Z"}
+{"run_id":"20261120T211808Z","machine":"r8m-acs","cpus":20,"mem_gb":62.7,"dataset":"acs","system":"ours","sink":"csv","round":3,"seconds":11.545,"rows":1476313,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:19:12Z"}

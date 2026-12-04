@@ -1,0 +1,25 @@
+=== acs 14:17:51
+  round 1  ours   PG -> CSV    11.07 s  1476313 rows  ok
+  round 2  ours   PG -> CSV    14.44 s  1476313 rows  ok
+  round 3  ours   PG -> CSV    11.54 s  1476313 rows  ok
+| dataset | Ours PG→CSV |
+| acs | 11.5 |
+=== iot 14:19:13
+  round 1  ours   PG -> CSV    28.98 s  5833099 rows  ok
+  round 2  ours   PG -> CSV    37.29 s  5833099 rows  ok
+  round 3  ours   PG -> CSV    38.67 s  5833099 rows  ok
+| dataset | Ours PG→CSV |
+| iot | 37.3 |
+=== icu 14:22:47
+  round 1  ours   PG -> CSV    19.53 s  8978893 rows  ok
+  round 2  ours   PG -> CSV    23.76 s  8978893 rows  ok
+  round 3  ours   PG -> CSV    27.30 s  8978893 rows  ok
+| dataset | Ours PG→CSV |
+| icu | 23.8 |
+=== lineitem 14:25:05
+  round 1  ours   PG -> CSV   131.88 s  59986052 rows  ok
+  round 2  ours   PG -> CSV   131.92 s  59986052 rows  ok
+  round 3  ours   PG -> CSV   133.60 s  59986052 rows  ok
+| dataset | Ours PG→CSV |
+| lineitem | 131.9 |
+R8M_DONE

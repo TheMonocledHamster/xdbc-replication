@@ -1,0 +1,7 @@
+=== acs 14:41:31
+  round 1  ours   PG -> CSV    10.52 s  1476313 rows  ok
+  round 2  ours   PG -> CSV    14.61 s  1476313 rows  ok
+  round 3  ours   PG -> CSV    11.23 s  1476313 rows  ok
+| dataset | Ours PG→CSV |
+| acs | 11.2 |
+=== iot 14:42:54

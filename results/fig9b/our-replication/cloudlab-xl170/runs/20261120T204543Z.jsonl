@@ -1,0 +1,1 @@
+{"run_id":"20261120T204543Z","machine":"r8-lineitem","cpus":20,"mem_gb":62.7,"dataset":"lineitem","system":"ours","sink":"csv","round":1,"seconds":133.385,"rows":59986052,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T20:51:28Z"}

@@ -1,0 +1,3 @@
+{"run_id":"20261120T211931Z","machine":"r8m-iot","cpus":20,"mem_gb":62.7,"dataset":"iot","system":"ours","sink":"csv","round":1,"seconds":28.983,"rows":5833099,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:21:30Z"}
+{"run_id":"20261120T211931Z","machine":"r8m-iot","cpus":20,"mem_gb":62.7,"dataset":"iot","system":"ours","sink":"csv","round":2,"seconds":37.294,"rows":5833099,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:22:07Z"}
+{"run_id":"20261120T211931Z","machine":"r8m-iot","cpus":20,"mem_gb":62.7,"dataset":"iot","system":"ours","sink":"csv","round":3,"seconds":38.668,"rows":5833099,"ok":true,"jdbc_mode":"off","transfer_config":"transfer_multi_r8","time":"2026-11-20T21:22:46Z"}

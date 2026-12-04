@@ -1,0 +1,123 @@
+Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [bench-target internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.28kB done
+#1 DONE 0.0s
+
+#2 [bench-target internal] load metadata for docker.io/library/postgres:17
+#2 DONE 0.0s
+
+#3 [bench-target internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [bench-target 1/4] FROM docker.io/library/postgres:17
+#4 DONE 0.0s
+
+#5 [bench-target internal] load build context
+#5 transferring context: 38B done
+#5 DONE 0.0s
+
+#6 [bench-target 2/4] RUN apt-get update && apt-get install -qy --no-install-recommends       openjdk-21-jdk-headless git make gcc libc6-dev curl ca-certificates postgresql-server-dev-17  && rm -rf /var/lib/apt/lists/*  && ln -s "$(dirname "$(find /usr/lib/jvm -name libjvm.so | head -1)")/libjvm.so" /usr/lib/libjvm.so  && mkdir -p /opt/jdbc && curl -fsSL -o /opt/jdbc/postgresql-42.7.4.jar https://jdbc.postgresql.org/download/postgresql-42.7.4.jar  && git clone https://github.com/pgspider/jdbc_fdw.git /jdbc_fdw && cd /jdbc_fdw && git checkout "02f245b99fe9d574ac4e74c3ebd5039f551bf9fd"
+#6 CACHED
+
+#7 [bench-target 3/4] COPY fetch-size.patch /tmp/fetch-size.patch
+#7 CACHED
+
+#8 [bench-target 4/4] RUN cd /jdbc_fdw && git apply /tmp/fetch-size.patch && make clean USE_PGXS=1 && make install USE_PGXS=1
+#8 CACHED
+
+#9 [bench-target] exporting to image
+#9 exporting layers done
+#9 writing image sha256:1188b0aaf096530725d4783ad04bd5c30168c84e4de7870c90d6fcc098806bfc done
+#9 naming to docker.io/library/xdbc-bench-target:local done
+#9 DONE 0.0s
+
+#10 [bench-target] resolving provenance for metadata file
+#10 DONE 0.0s
+ bench-target  Built
+#0 building with "default" instance using docker driver
+
+#1 [bench internal] load build definition from Dockerfile
+#1 transferring dockerfile: 531B done
+#1 DONE 0.0s
+
+#2 [bench internal] load metadata for docker.io/library/golang:1.26
+#2 DONE 0.0s
+
+#3 [bench internal] load metadata for docker.io/library/debian:bookworm-slim
+#3 DONE 0.4s
+
+#4 [bench internal] load .dockerignore
+#4 transferring context: 288B done
+#4 DONE 0.0s
+
+#5 [bench stage-1 1/5] FROM docker.io/library/debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
+#5 DONE 0.0s
+
+#6 [bench build 1/6] FROM docker.io/library/golang:1.26
+#6 DONE 0.0s
+
+#7 [bench internal] load build context
+#7 transferring context: 26.54kB 0.0s done
+#7 DONE 0.0s
+
+#8 [bench build 2/6] WORKDIR /src
+#8 CACHED
+
+#9 [bench build 3/6] COPY go.mod go.sum ./
+#9 CACHED
+
+#10 [bench build 4/6] RUN go mod download
+#10 CACHED
+
+#11 [bench build 5/6] COPY . .
+#11 DONE 3.2s
+
+#12 [bench build 6/6] RUN CGO_ENABLED=0 go build -o /out/server ./cmd/server &&     CGO_ENABLED=0 go build -o /out/client ./cmd/client &&     CGO_ENABLED=0 go build -o /out/harness ./cmd/harness
+#12 DONE 12.7s
+
+#13 [bench stage-1 2/5] WORKDIR /app
+#13 CACHED
+
+#14 [bench stage-1 3/5] COPY --from=build /out/ /usr/local/bin/
+#14 CACHED
+
+#15 [bench stage-1 4/5] COPY testdata/ testdata/
+#15 DONE 0.0s
+
+#16 [bench stage-1 5/5] COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+#16 DONE 0.0s
+
+#17 [bench] exporting to image
+#17 exporting layers 0.0s done
+#17 writing image sha256:e7907b33293e225837fee6513b53152daa7fe253c6807dc1990bddb0101e6bcb done
+#17 naming to docker.io/library/xdbc-replication:local done
+#17 DONE 0.0s
+
+#18 [bench] resolving provenance for metadata file
+#18 DONE 0.0s
+Fig. 9b benchmark, run 20261120T204543Z
+  datasets: lineitem
+  systems:  ours
+  rounds:   1, sinks: csv
+  ours:     transfer_multi_r8
+
+== lineitem: loading source table
+loaded lineitem: 59986052 rows
+== lineitem: starting our server and clients
+== lineitem: timing
+bench lineitem: 59986052 source rows, 1 rounds, systems=ours sinks=csv
+  round 1  ours   PG -> CSV   133.38 s  59986052 rows  ok
+
+Median seconds, run 20261120T204543Z (r8-lineitem 20 CPUs, 63 GB visible to Docker)
+
+| dataset | Ours PG→CSV |
+|---|---|
+| lineitem | 133.4 |
+
+Raw results: bench-results/20261120T204543Z.jsonl
+To see them as the Fig. 9b chart, open https://claude.ai/artifact/6d7yED3FfpTFSj7dHxYGBa and drop that file on the page.
+R8_EXIT 0

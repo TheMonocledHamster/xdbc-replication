@@ -1,0 +1,19 @@
+fdw,dataset,run,execution_time,round,battery
+native_fdw,ss13husallm,1,17.9795,1,44%; discharging
+xdbc,ss13husallm,1,9.46564,1,43%; discharging
+native_fdw,inputeventsm,1,27.2803,1,43%; discharging
+xdbc,inputeventsm,1,12.2291,1,43%; discharging
+native_fdw,iotm,1,52.3165,1,42%; discharging
+xdbc,iotm,1,38.7316,1,41%; discharging
+native_fdw,ss13husallm,1,22.2306,2,41%; discharging
+xdbc,ss13husallm,1,9.51749,2,41%; discharging
+native_fdw,inputeventsm,1,29.0438,2,41%; discharging
+xdbc,inputeventsm,1,15.9159,2,40%; discharging
+native_fdw,iotm,1,58.3325,2,40%; discharging
+xdbc,iotm,1,24.574,2,39%; discharging
+native_fdw,ss13husallm,1,21.2107,3,39%; discharging
+xdbc,ss13husallm,1,9.17112,3,39%; discharging
+native_fdw,inputeventsm,1,32.0933,3,38%; discharging
+xdbc,inputeventsm,1,12.2846,3,38%; discharging
+native_fdw,iotm,1,49.1833,3,38%; discharging
+xdbc,iotm,1,20.2688,3,37%; discharging

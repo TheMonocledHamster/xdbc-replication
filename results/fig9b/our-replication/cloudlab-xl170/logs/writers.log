@@ -1,0 +1,12 @@
+=== transfer_multi
+  rounds:   3, sinks: csv
+bench iot: 1458275 source rows, 3 rounds, systems=ours,native sinks=csv
+  round 1  native PG -> CSV    37.64 s  1458275 rows  ok
+  round 1  ours   PG -> CSV    12.74 s  1458275 rows  ok
+  round 2  native PG -> CSV    39.78 s  1458275 rows  ok
+  round 2  ours   PG -> CSV    14.88 s  1458275 rows  ok
+  round 3  native PG -> CSV    38.55 s  1458275 rows  ok
+  round 3  ours   PG -> CSV    15.22 s  1458275 rows  ok
+=== transfer_multi_w4
+  rounds:   3, sinks: csv
+WRITERS_DONE

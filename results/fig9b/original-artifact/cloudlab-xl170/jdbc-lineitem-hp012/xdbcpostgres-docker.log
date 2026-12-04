@@ -1,0 +1,13 @@
+Create new connection 24593
+2026-12-03 23:34:38.188 UTC [1] LOG:  starting PostgreSQL 13.23 (Ubuntu 13.23-1.pgdg22.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0, 64-bit
+2026-12-03 23:34:38.188 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-03 23:34:38.188 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-03 23:34:38.189 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-03 23:34:38.193 UTC [7] LOG:  database system was interrupted; last known up at 2026-12-03 23:34:25 UTC
+2026-12-03 23:34:38.216 UTC [7] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-03 23:34:38.218 UTC [7] LOG:  redo starts at 0/15CFFF8
+2026-12-03 23:34:38.218 UTC [7] LOG:  invalid record length at 0/15D0108: wanted 24, got 0
+2026-12-03 23:34:38.218 UTC [7] LOG:  redo done at 0/15D00C0
+2026-12-03 23:34:38.237 UTC [1] LOG:  database system is ready to accept connections
+2026-12-04 01:25:14.142 UTC [73] postgres@db1 ERROR:  remote server returned an error
+2026-12-04 01:25:14.142 UTC [73] postgres@db1 STATEMENT:  SET statement_timeout = 1200000; COPY (select * from jdbc.lineitem_sf10) TO '/tmp/out' WITH CSV HEADER;
